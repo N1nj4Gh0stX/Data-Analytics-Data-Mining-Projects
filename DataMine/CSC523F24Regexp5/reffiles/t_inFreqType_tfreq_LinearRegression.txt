@@ -1,0 +1,73 @@
+ModelKey:
+	LinearRegression
+ModelType:
+	regress
+TargetAttr:
+	tfreq
+TrainingFile:
+	./tempDataFiles/inFreqType.arff
+TestingFile:
+	None
+NumTrain:
+	5400
+NumTest:
+	0
+ModelResults:
+	Regress(Target=tfreq, pearsonr=0.9179, MAE=0.0914, RMSE=0.1153, RAE=36.3779, RRSE=39.6716, Instances=5400, NumberLeavesRules=53, TreeSize=None, TreeDepth=None, ModelText=Options: -S 0 -R 1.0E-8 -num-decimal-places 4 
+	=== Classifier model (full training set) ===
+	Linear Regression Model
+	tfreq =
+	     -0.2412 * ampl2 +
+	      0.9458 * freq2 +
+	      0.2215 * ampl3 +
+	      0.6427 * freq3 +
+	      0.1958 * ampl4 +
+	     -0.1644 * freq4 +
+	      0.1042 * ampl5 +
+	      0.0363 * freq5 +
+	     -0.0438 * ampl6 +
+	     -0.0626 * freq6 +
+	     -0.5427 * ampl7 +
+	     -0.051  * freq7 +
+	      0.2034 * ampl8 +
+	      0.0363 * freq8 +
+	     -0.2258 * ampl9 +
+	     -0.0646 * freq9 +
+	      0.0396 * ampl10 +
+	     -0.0295 * freq10 +
+	     -0.0209 * ampl11 +
+	     -0.0656 * freq11 +
+	      0.0987 * ampl12 +
+	     -0.0584 * freq12 +
+	     -0.0227 * ampl13 +
+	     -0.0279 * freq13 +
+	     -0.0478 * ampl14 +
+	     -0.0199 * freq14 +
+	     -0.0977 * ampl18 +
+	      0.0441 * ampl20 +
+	     -0.043  * ampl21 +
+	     -0.0208 * freq21 +
+	     -0.069  * ampl25 +
+	     -0.0257 * freq25 +
+	      0.1059 * ampl26 +
+	     -0.0965 * ampl27 +
+	     -0.0209 * freq27 +
+	     -0.0239 * freq28 +
+	      0.0484 * ampl29 +
+	     -0.0213 * freq29 +
+	     -0.0331 * ampl31 +
+	     -0.0269 * freq31 +
+	     -0.0653 * ampl32 +
+	     -0.037  * freq32 +
+	      0.2044 * rawampl1 +
+	      1.2446 * rawfreq1 +
+	      0.1639 * P0 +
+	      0.4899 * P25 +
+	      0.4174 * P75 +
+	      0.1922 * P100 +
+	      0.0987 * MAX +
+	     -0.6978 * MEAN +
+	     -0.3506 * PSTDEV +
+	     -0.2241 * reversals +
+	      0.0321
+	)

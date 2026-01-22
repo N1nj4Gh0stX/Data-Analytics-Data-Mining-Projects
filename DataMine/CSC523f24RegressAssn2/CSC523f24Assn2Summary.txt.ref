@@ -1,0 +1,432 @@
+*******************************************************
+DATA 1 wavetypeAll CLASSIFIER decisionTreeEntropy TRAIN # 2700 TEST # 2700 kappa 1.000000 Correct 2700 %correct 1.000000
+ATTRIBUTES FOR DATA 1['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: sine'],
+['C3: triangle'],
+['C4: risingsaw'],
+['C5: pulse']]
+
+  P0  P1  P2  P3  P4  P5
+ 467   0   0   0   0   0  A0
+   0 424   0   0   0   0  A1
+   0   0 447   0   0   0  A2
+   0   0   0 461   0   0  A3
+   0   0   0   0 442   0  A4
+   0   0   0   0   0 459  A5
+*******************************************************
+DATA 2 wavetypeAll CLASSIFIER randomForestClassifier TRAIN # 2700 TEST # 2700 kappa 1.000000 Correct 2700 %correct 1.000000
+ATTRIBUTES FOR DATA 2['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: sine'],
+['C3: triangle'],
+['C4: risingsaw'],
+['C5: pulse']]
+
+  P0  P1  P2  P3  P4  P5
+ 467   0   0   0   0   0  A0
+   0 424   0   0   0   0  A1
+   0   0 447   0   0   0  A2
+   0   0   0 461   0   0  A3
+   0   0   0   0 442   0  A4
+   0   0   0   0   0 459  A5
+*******************************************************
+DATA 3 wavetypeAll CLASSIFIER gaussianNB TRAIN # 2700 TEST # 2700 kappa 0.844595 Correct 2350 %correct 0.870370
+ATTRIBUTES FOR DATA 3['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: sine'],
+['C3: triangle'],
+['C4: risingsaw'],
+['C5: pulse']]
+
+  P0  P1  P2  P3  P4  P5
+ 467   0   0   0   0   0  A0
+   0 392   0   0  32   0  A1
+   4   0 443   0   0   0  A2
+   9 150 129 173   0   0  A3
+   0  26   0   0 416   0  A4
+   0   0   0   0   0 459  A5
+*******************************************************
+DATA 4 wavetypeAll CLASSIFIER baggingClassifier TRAIN # 2700 TEST # 2700 kappa 1.000000 Correct 2700 %correct 1.000000
+ATTRIBUTES FOR DATA 4['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: sine'],
+['C3: triangle'],
+['C4: risingsaw'],
+['C5: pulse']]
+
+  P0  P1  P2  P3  P4  P5
+ 467   0   0   0   0   0  A0
+   0 424   0   0   0   0  A1
+   0   0 447   0   0   0  A2
+   0   0   0 461   0   0  A3
+   0   0   0   0 442   0  A4
+   0   0   0   0   0 459  A5
+*******************************************************
+DATA 5 wavetypeAll CLASSIFIER adaBoostClassifier TRAIN # 2700 TEST # 2700 kappa 0.202256 Correct 901 %correct 0.333704
+ATTRIBUTES FOR DATA 5['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: sine'],
+['C3: triangle'],
+['C4: risingsaw'],
+['C5: pulse']]
+
+  P0  P1  P2  P3  P4  P5
+   0   0   0   0 467   0  A0
+   0   0   0   0 424   0  A1
+   0   0   0   0 447   0  A2
+   0   0   0   0 461   0  A3
+   0   0   0   0 442   0  A4
+   0   0   0   0   0 459  A5
+*******************************************************
+DATA 6 wavetypeAll CLASSIFIER knnClassifier1 TRAIN # 2700 TEST # 2700 kappa 0.990221 Correct 2678 %correct 0.991852
+ATTRIBUTES FOR DATA 6['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: sine'],
+['C3: triangle'],
+['C4: risingsaw'],
+['C5: pulse']]
+
+  P0  P1  P2  P3  P4  P5
+ 467   0   0   0   0   0  A0
+   0 424   0   0   0   0  A1
+   0   0 445   2   0   0  A2
+   0   0  20 441   0   0  A3
+   0   0   0   0 442   0  A4
+   0   0   0   0   0 459  A5
+*******************************************************
+DATA 7 wavetypeAll CLASSIFIER decisionTreeEntropy_maxdepth=5 TRAIN # 2700 TEST # 2700 kappa 0.997777 Correct 2695 %correct 0.998148
+ATTRIBUTES FOR DATA 7['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: sine'],
+['C3: triangle'],
+['C4: risingsaw'],
+['C5: pulse']]
+
+  P0  P1  P2  P3  P4  P5
+ 467   0   0   0   0   0  A0
+   0 424   0   0   0   0  A1
+   0   0 447   0   0   0  A2
+   0   0   5 456   0   0  A3
+   0   0   0   0 442   0  A4
+   0   0   0   0   0 459  A5
+*******************************************************
+DATA 8 wavetypeAll CLASSIFIER decisionTreeEntropy_maxdepth=4 TRAIN # 2700 TEST # 2700 kappa 0.981331 Correct 2658 %correct 0.984444
+ATTRIBUTES FOR DATA 8['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: sine'],
+['C3: triangle'],
+['C4: risingsaw'],
+['C5: pulse']]
+
+  P0  P1  P2  P3  P4  P5
+ 467   0   0   0   0   0  A0
+   0 424   0   0   0   0  A1
+   0   0 447   0   0   0  A2
+   0   0  42 419   0   0  A3
+   0   0   0   0 442   0  A4
+   0   0   0   0   0 459  A5
+*******************************************************
+DATA 9 wavetypeAll CLASSIFIER decisionTreeEntropy_maxdepth=3 TRAIN # 2700 TEST # 2700 kappa 0.973769 Correct 2641 %correct 0.978148
+ATTRIBUTES FOR DATA 9['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: sine'],
+['C3: triangle'],
+['C4: risingsaw'],
+['C5: pulse']]
+
+  P0  P1  P2  P3  P4  P5
+ 467   0   0   0   0   0  A0
+   0 424   0   0   0   0  A1
+   0   0 388  59   0   0  A2
+   0   0   0 461   0   0  A3
+   0   0   0   0 442   0  A4
+   0   0   0   0   0 459  A5
+*******************************************************
+DATA 10 wavetypeAll CLASSIFIER decisionTreeEntropy_maxdepth=2 TRAIN # 2700 TEST # 2700 kappa 0.591985 Correct 1780 %correct 0.659259
+ATTRIBUTES FOR DATA 10['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: sine'],
+['C3: triangle'],
+['C4: risingsaw'],
+['C5: pulse']]
+
+  P0  P1  P2  P3  P4  P5
+ 467   0   0   0   0   0  A0
+   0 424   0   0   0   0  A1
+   0   0 447   0   0   0  A2
+   0   0 461   0   0   0  A3
+   0   0   0   0 442   0  A4
+   0   0   0   0 459   0  A5
+*******************************************************
+DATA 11 wavetypeMinAttr CLASSIFIER decisionTreeEntropy_maxdepth=3 TRAIN # 2700 TEST # 2700 kappa 0.973769 Correct 2641 %correct 0.978148
+ATTRIBUTES FOR DATA 11['ampl10', 'freq11', 'P50', 'P100'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: sine'],
+['C3: triangle'],
+['C4: risingsaw'],
+['C5: pulse']]
+
+  P0  P1  P2  P3  P4  P5
+ 467   0   0   0   0   0  A0
+   0 424   0   0   0   0  A1
+   0   0 388  59   0   0  A2
+   0   0   0 461   0   0  A3
+   0   0   0   0 442   0  A4
+   0   0   0   0   0 459  A5
+*******************************************************
+DATA 12 wavetypeMinAttr CLASSIFIER randomForestClassifier_maxdepth=3 TRAIN # 2700 TEST # 2700 kappa 0.955983 Correct 2601 %correct 0.963333
+ATTRIBUTES FOR DATA 12['ampl10', 'freq11', 'P50', 'P100'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: sine'],
+['C3: triangle'],
+['C4: risingsaw'],
+['C5: pulse']]
+
+  P0  P1  P2  P3  P4  P5
+ 467   0   0   0   0   0  A0
+   0 401   0   0  23   0  A1
+   0   0 388  59   0   0  A2
+   5   0   0 456   0   0  A3
+   0  12   0   0 430   0  A4
+   0   0   0   0   0 459  A5
+*******************************************************
+DATA 13 wavetypeMinAttr CLASSIFIER gaussianNB TRAIN # 2700 TEST # 2700 kappa 0.840904 Correct 2342 %correct 0.867407
+ATTRIBUTES FOR DATA 13['ampl10', 'freq11', 'P50', 'P100'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: sine'],
+['C3: triangle'],
+['C4: risingsaw'],
+['C5: pulse']]
+
+  P0  P1  P2  P3  P4  P5
+ 458   0   9   0   0   0  A0
+  16 408   0   0   0   0  A1
+  51   0 396   0   0   0  A2
+  41  10 231 179   0   0  A3
+   0   0   0   0 442   0  A4
+   0   0   0   0   0 459  A5
+*******************************************************
+DATA 14 wavetypeMinAttr CLASSIFIER baggingClassifier TRAIN # 2700 TEST # 2700 kappa 0.997333 Correct 2694 %correct 0.997778
+ATTRIBUTES FOR DATA 14['ampl10', 'freq11', 'P50', 'P100'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: sine'],
+['C3: triangle'],
+['C4: risingsaw'],
+['C5: pulse']]
+
+  P0  P1  P2  P3  P4  P5
+ 467   0   0   0   0   0  A0
+   0 424   0   0   0   0  A1
+   0   0 443   4   0   0  A2
+   0   0   2 459   0   0  A3
+   0   0   0   0 442   0  A4
+   0   0   0   0   0 459  A5
+*******************************************************
+DATA 15 wavetypeMinAttr CLASSIFIER adaBoostClassifier TRAIN # 2700 TEST # 2700 kappa 0.222164 Correct 949 %correct 0.351481
+ATTRIBUTES FOR DATA 15['ampl10', 'freq11', 'P50', 'P100'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: sine'],
+['C3: triangle'],
+['C4: risingsaw'],
+['C5: pulse']]
+
+  P0  P1  P2  P3  P4  P5
+   0   0 467   0   0   0  A0
+   0  51   0   0 373   0  A1
+   0   0   0 447   0   0  A2
+   0   0   5 456   0   0  A3
+   0   0   0   0 442   0  A4
+   0   1   0   0 458   0  A5
+*******************************************************
+DATA 16 wavetypeMinAttr CLASSIFIER knnClassifier1 TRAIN # 2700 TEST # 2700 kappa 0.901328 Correct 2478 %correct 0.917778
+ATTRIBUTES FOR DATA 16['ampl10', 'freq11', 'P50', 'P100'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: sine'],
+['C3: triangle'],
+['C4: risingsaw'],
+['C5: pulse']]
+
+  P0  P1  P2  P3  P4  P5
+ 449   0   8  10   0   0  A0
+   0 424   0   0   0   0  A1
+   2   0 372  73   0   0  A2
+   2   0 127 332   0   0  A3
+   0   0   0   0 442   0  A4
+   0   0   0   0   0 459  A5
+*******************************************************
+DATA 17 wavetypeFilter_1 CLASSIFIER decisionTreeEntropy_maxdepth=3 TRAIN # 900 TEST # 900 kappa 1.000000 Correct 900 %correct 1.000000
+ATTRIBUTES FOR DATA 17['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: triangle'],
+['C1: risingsaw'],
+['C2: fallingsaw'],
+['C3: pulse'],
+['C4: square'],
+['C5: sine']]
+
+  P0  P1  P2  P3  P4  P5
+ 167   0   0   0   0   0  A0
+   0 138   0   0   0   0  A1
+   0   0 160   0   0   0  A2
+   0   0   0 144   0   0  A3
+   0   0   0   0 137   0  A4
+   0   0   0   0   0 154  A5
+*******************************************************
+DATA 18 wavetypeFilter_2 CLASSIFIER decisionTreeEntropy_maxdepth=3 TRAIN # 900 TEST # 900 kappa 1.000000 Correct 900 %correct 1.000000
+ATTRIBUTES FOR DATA 18['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: square'],
+['C2: triangle'],
+['C3: sine'],
+['C4: pulse'],
+['C5: risingsaw']]
+
+  P0  P1  P2  P3  P4  P5
+ 158   0   0   0   0   0  A0
+   0 145   0   0   0   0  A1
+   0   0 142   0   0   0  A2
+   0   0   0 148   0   0  A3
+   0   0   0   0 154   0  A4
+   0   0   0   0   0 153  A5
+*******************************************************
+DATA 19 wavetypeFilter_3 CLASSIFIER decisionTreeEntropy_maxdepth=3 TRAIN # 900 TEST # 900 kappa 1.000000 Correct 900 %correct 1.000000
+ATTRIBUTES FOR DATA 19['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> twavetype
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: fallingsaw'],
+['C1: sine'],
+['C2: risingsaw'],
+['C3: pulse'],
+['C4: square'],
+['C5: triangle']]
+
+  P0  P1  P2  P3  P4  P5
+ 150   0   0   0   0   0  A0
+   0 148   0   0   0   0  A1
+   0   0 154   0   0   0  A2
+   0   0   0 156   0   0  A3
+   0   0   0   0 140   0  A4
+   0   0   0   0   0 152  A5
+*******************************************************
+DATA 20 duplicateAllAttr CLASSIFIER decisionTreeEntropy_maxdepth=3 TRAIN # 2700 TEST # 2700 kappa 0.945528 Correct 2602 %correct 0.963704
+ATTRIBUTES FOR DATA 20['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tduplication
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: 3'], ['C1: 2'], ['C2: 1']]
+
+  P0  P1  P2
+ 854  48   0  A0
+   0 913   1  A1
+   0  49 835  A2
+*******************************************************
+DATA 21 gain0attr REGRESSOR linearRegression TRAIN # 2700 TEST # 2700 CC 1.000000 RMSQE 0.000008 MABSE 0.000007 AMN 0.25 PMN 0.25 AMX 1.00 PMX 1.00 AVG 0.63 PVG 0.63 AMD 0.64 PMD 0.64 ASD 0.22 PSD 0.22
+ATTRIBUTES FOR DATA 21 ['MAX'] -> tgain
+*******************************************************
+*******************************************************
+DATA 22 gain0attrNorm REGRESSOR linearRegression TRAIN # 2700 TEST # 2700 CC 1.000000 RMSQE 0.000008 MABSE 0.000007 AMN 0.25 PMN 0.25 AMX 1.00 PMX 1.00 AVG 0.63 PVG 0.63 AMD 0.64 PMD 0.64 ASD 0.22 PSD 0.22
+ATTRIBUTES FOR DATA 22 ['MAX'] -> tgain
+*******************************************************
+*******************************************************
+DATA 23 gain1attrNorm REGRESSOR linearRegression TRAIN # 2700 TEST # 2700 CC 1.000000 RMSQE 0.000009 MABSE 0.000008 AMN 0.25 PMN 0.25 AMX 1.00 PMX 1.00 AVG 0.63 PVG 0.63 AMD 0.64 PMD 0.64 ASD 0.22 PSD 0.22
+ATTRIBUTES FOR DATA 23 ['MIN'] -> tgain
+*******************************************************
+*******************************************************
+DATA 24 freqAllDataNorm REGRESSOR linearRegression TRAIN # 2700 TEST # 2700 CC 0.916407 RMSQE 208.857412 MABSE 164.856088 AMN 200.00 PMN -28.10 AMX 2000.00 PMX 2389.72 AVG 1094.41 PVG 1096.45 AMD 1090.00 PMD 1089.17 ASD 521.60 PSD 483.77
+ATTRIBUTES FOR DATA 24 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************
+*******************************************************
+DATA 25 freqAllDataNorm REGRESSOR decisionTreeRegressor TRAIN # 2700 TEST # 2700 CC 0.994586 RMSQE 54.302811 MABSE 19.506111 AMN 200.00 PMN 200.00 AMX 2000.00 PMX 1999.00 AVG 1094.41 PVG 1093.75 AMD 1090.00 PMD 1091.00 ASD 521.60 PSD 522.00
+ATTRIBUTES FOR DATA 25 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************
+*******************************************************
+DATA 26 freqAllDataNorm REGRESSOR decisionTreeEntropy_min_samples_leaf=50 TRAIN # 2700 TEST # 2700 CC 0.988733 RMSQE 78.099941 MABSE 44.026248 AMN 200.00 PMN 238.19 AMX 2000.00 PMX 1959.65 AVG 1094.41 PVG 1093.51 AMD 1090.00 PMD 1087.68 ASD 521.60 PSD 514.15
+ATTRIBUTES FOR DATA 26 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************
+*******************************************************
+DATA 27 freqAllDataNorm REGRESSOR decisionTreeEntropy_min_samples_leaf=100 TRAIN # 2700 TEST # 2700 CC 0.984181 RMSQE 92.414865 MABSE 58.547271 AMN 200.00 PMN 272.10 AMX 2000.00 PMX 1936.77 AVG 1094.41 PVG 1093.70 AMD 1090.00 PMD 1119.46 ASD 521.60 PSD 512.78
+ATTRIBUTES FOR DATA 27 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************
+*******************************************************
+DATA 28 freqAllDataNorm REGRESSOR decisionTreeEntropy_min_samples_leaf=150 TRAIN # 2700 TEST # 2700 CC 0.980236 RMSQE 103.242508 MABSE 66.522278 AMN 200.00 PMN 264.40 AMX 2000.00 PMX 1918.72 AVG 1094.41 PVG 1092.68 AMD 1090.00 PMD 1119.46 ASD 521.60 PSD 508.44
+ATTRIBUTES FOR DATA 28 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************
+*******************************************************
+DATA 29 freqAllDataNorm REGRESSOR decisionTreeEntropy_min_samples_leaf=200 TRAIN # 2700 TEST # 2700 CC 0.974931 RMSQE 116.117368 MABSE 82.145335 AMN 200.00 PMN 325.55 AMX 2000.00 PMX 1860.16 AVG 1094.41 PVG 1095.00 AMD 1090.00 PMD 1195.80 ASD 521.60 PSD 504.89
+ATTRIBUTES FOR DATA 29 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************
+*******************************************************
+DATA 30 freqAllDataNorm REGRESSOR decisionTreeEntropy_min_samples_leaf=250 TRAIN # 2700 TEST # 2700 CC 0.973878 RMSQE 118.474898 MABSE 84.222646 AMN 200.00 PMN 381.61 AMX 2000.00 PMX 1860.16 AVG 1094.41 PVG 1094.44 AMD 1090.00 PMD 1195.80 ASD 521.60 PSD 505.10
+ATTRIBUTES FOR DATA 30 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************
+*******************************************************
+DATA 31 freqAllDataNorm REGRESSOR decisionTreeEntropy_min_samples_leaf=300 TRAIN # 2700 TEST # 2700 CC 0.967478 RMSQE 131.955736 MABSE 99.242465 AMN 200.00 PMN 377.95 AMX 2000.00 PMX 1824.81 AVG 1094.41 PVG 1092.44 AMD 1090.00 PMD 1195.80 ASD 521.60 PSD 504.47
+ATTRIBUTES FOR DATA 31 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************
+*******************************************************
+DATA 32 freqAllDataNorm REGRESSOR decisionTreeEntropy_min_samples_leaf=350 TRAIN # 2700 TEST # 2700 CC 0.966179 RMSQE 134.546851 MABSE 100.506776 AMN 200.00 PMN 378.68 AMX 2000.00 PMX 1771.71 AVG 1094.41 PVG 1091.14 AMD 1090.00 PMD 1195.80 ASD 521.60 PSD 503.43
+ATTRIBUTES FOR DATA 32 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************
+*******************************************************
+DATA 33 freqAllDataNorm REGRESSOR decisionTreeEntropy_min_samples_leaf=400 TRAIN # 2700 TEST # 2700 CC 0.953757 RMSQE 156.819829 MABSE 125.035562 AMN 200.00 PMN 439.97 AMX 2000.00 PMX 1771.71 AVG 1094.41 PVG 1090.95 AMD 1090.00 PMD 1326.08 ASD 521.60 PSD 497.76
+ATTRIBUTES FOR DATA 33 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************
+*******************************************************
+DATA 34 freqAllDataNorm REGRESSOR decisionTreeEntropy_min_samples_leaf=450 TRAIN # 2700 TEST # 2700 CC 0.953757 RMSQE 156.819829 MABSE 125.035562 AMN 200.00 PMN 439.97 AMX 2000.00 PMX 1771.71 AVG 1094.41 PVG 1090.95 AMD 1090.00 PMD 1326.08 ASD 521.60 PSD 497.76
+ATTRIBUTES FOR DATA 34 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************
+*******************************************************
+DATA 35 freqAllDataNorm REGRESSOR decisionTreeEntropy_min_samples_leaf=500 TRAIN # 2700 TEST # 2700 CC 0.953757 RMSQE 156.819829 MABSE 125.035562 AMN 200.00 PMN 439.97 AMX 2000.00 PMX 1771.71 AVG 1094.41 PVG 1090.95 AMD 1090.00 PMD 1326.08 ASD 521.60 PSD 497.76
+ATTRIBUTES FOR DATA 35 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************
+*******************************************************
+DATA 36 freqAllDataNorm REGRESSOR decisionTreeEntropy_min_samples_leaf=550 TRAIN # 2700 TEST # 2700 CC 0.953757 RMSQE 156.819829 MABSE 125.035562 AMN 200.00 PMN 439.97 AMX 2000.00 PMX 1771.71 AVG 1094.41 PVG 1090.95 AMD 1090.00 PMD 1326.08 ASD 521.60 PSD 497.76
+ATTRIBUTES FOR DATA 36 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************
+*******************************************************
+DATA 37 freqAllDataNorm REGRESSOR decisionTreeEntropy_min_samples_leaf=600 TRAIN # 2700 TEST # 2700 CC 0.948711 RMSQE 164.936329 MABSE 130.823564 AMN 200.00 PMN 438.51 AMX 2000.00 PMX 1771.71 AVG 1094.41 PVG 1090.93 AMD 1090.00 PMD 1326.08 ASD 521.60 PSD 494.77
+ATTRIBUTES FOR DATA 37 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************
+*******************************************************
+DATA 38 freqAllDataNorm REGRESSOR decisionTreeEntropy_min_samples_leaf=650 TRAIN # 2700 TEST # 2700 CC 0.907043 RMSQE 219.631819 MABSE 178.356911 AMN 200.00 PMN 629.05 AMX 2000.00 PMX 1770.72 AVG 1094.41 PVG 1091.71 AMD 1090.00 PMD 1325.77 ASD 521.60 PSD 474.27
+ATTRIBUTES FOR DATA 38 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************
+*******************************************************
+DATA 39 freqAllDataNorm REGRESSOR decisionTreeEntropy_min_samples_leaf=700 TRAIN # 2700 TEST # 2700 CC 0.906315 RMSQE 220.494065 MABSE 179.558798 AMN 200.00 PMN 629.05 AMX 2000.00 PMX 1742.67 AVG 1094.41 PVG 1089.52 AMD 1090.00 PMD 1315.80 ASD 521.60 PSD 470.40
+ATTRIBUTES FOR DATA 39 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************
+*******************************************************
+DATA 40 freqAllDataNorm REGRESSOR decisionTreeEntropy_min_samples_leaf=750 TRAIN # 2700 TEST # 2700 CC 0.851926 RMSQE 273.179444 MABSE 235.634244 AMN 200.00 PMN 629.05 AMX 2000.00 PMX 1527.59 AVG 1094.41 PVG 1093.96 AMD 1090.00 PMD 1527.59 ASD 521.60 PSD 449.00
+ATTRIBUTES FOR DATA 40 ['ampl2', 'freq2', 'ampl3', 'freq3', 'ampl4', 'freq4', 'ampl5', 'freq5', 'ampl6', 'freq6', 'ampl7', 'freq7', 'ampl8', 'freq8', 'ampl9', 'freq9', 'ampl10', 'freq10', 'ampl11', 'freq11', 'ampl12', 'freq12', 'ampl13', 'freq13', 'ampl14', 'freq14', 'ampl15', 'freq15', 'ampl16', 'freq16', 'ampl17', 'freq17', 'ampl18', 'freq18', 'ampl19', 'freq19', 'ampl20', 'freq20', 'ampl21', 'freq21', 'ampl22', 'freq22', 'ampl23', 'freq23', 'ampl24', 'freq24', 'ampl25', 'freq25', 'ampl26', 'freq26', 'ampl27', 'freq27', 'ampl28', 'freq28', 'ampl29', 'freq29', 'ampl30', 'freq30', 'ampl31', 'freq31', 'ampl32', 'freq32', 'rawampl1', 'rawfreq1', 'P0', 'P25', 'P50', 'P75', 'P100', 'MIN', 'MAX', 'MEAN', 'PSTDEV', 'MEDIAN', 'reversals'] -> tfreq
+*******************************************************

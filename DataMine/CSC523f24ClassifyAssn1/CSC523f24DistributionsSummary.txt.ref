@@ -1,0 +1,432 @@
+*******************************************************
+DATA 1 CSC523F24Assn1Student1 CLASSIFIER DummyClassifier TRAIN # 2500 TEST # 2500 kappa 0.000000 Correct 480 %correct 0.192000
+ATTRIBUTES FOR DATA 1['Mean', 'Hmean', 'Median', 'Pstdev', 'Pvariance', 'P25', 'P50', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+   0 520   0   0   0  A0
+   0 480   0   0   0  A1
+   0 512   0   0   0  A2
+   0 501   0   0   0  A3
+   0 487   0   0   0  A4
+*******************************************************
+DATA 2 CSC523F24Assn1Student1 CLASSIFIER DecisionTreeEntropy TRAIN # 2500 TEST # 2500 kappa 1.000000 Correct 2500 %correct 1.000000
+ATTRIBUTES FOR DATA 2['Mean', 'Hmean', 'Median', 'Pstdev', 'Pvariance', 'P25', 'P50', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0   0 487  A4
+*******************************************************
+DATA 3 CSC523F24Assn1Student1 CLASSIFIER DecisionTreeGini TRAIN # 2500 TEST # 2500 kappa 1.000000 Correct 2500 %correct 1.000000
+ATTRIBUTES FOR DATA 3['Mean', 'Hmean', 'Median', 'Pstdev', 'Pvariance', 'P25', 'P50', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0   0 487  A4
+*******************************************************
+DATA 4 CSC523F24Assn1Student1 CLASSIFIER GaussianNB TRAIN # 2500 TEST # 2500 kappa 1.000000 Correct 2500 %correct 1.000000
+ATTRIBUTES FOR DATA 4['Mean', 'Hmean', 'Median', 'Pstdev', 'Pvariance', 'P25', 'P50', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0   0 487  A4
+*******************************************************
+DATA 5 CSC523F24Assn1Student1 CLASSIFIER RandomForestClassifier TRAIN # 2500 TEST # 2500 kappa 1.000000 Correct 2500 %correct 1.000000
+ATTRIBUTES FOR DATA 5['Mean', 'Hmean', 'Median', 'Pstdev', 'Pvariance', 'P25', 'P50', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0   0 487  A4
+*******************************************************
+DATA 6 CSC523F24Assn1Student1 CLASSIFIER BaggingClassifier TRAIN # 2500 TEST # 2500 kappa 1.000000 Correct 2500 %correct 1.000000
+ATTRIBUTES FOR DATA 6['Mean', 'Hmean', 'Median', 'Pstdev', 'Pvariance', 'P25', 'P50', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0   0 487  A4
+*******************************************************
+DATA 7 CSC523F24Assn1Student1 CLASSIFIER AdaBoostClassifier TRAIN # 2500 TEST # 2500 kappa 1.000000 Correct 2500 %correct 1.000000
+ATTRIBUTES FOR DATA 7['Mean', 'Hmean', 'Median', 'Pstdev', 'Pvariance', 'P25', 'P50', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0   0 487  A4
+*******************************************************
+DATA 8 CSC523F24Assn1Student2 CLASSIFIER DecisionTreeEntropy TRAIN # 2500 TEST # 2500 kappa 0.166667 Correct 500 %correct 0.200000
+ATTRIBUTES FOR DATA 8['Mean', 'Hmean', 'Median', 'Pstdev', 'Pvariance', 'P25', 'P50', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+   P0   P1   P2   P3   P4
+    0    0    0    0    0   A0
+    0  500    0    0    0   A1
+    0    0    0 1000    0   A2
+    0    0    0    0    0   A3
+ 1000    0    0    0    0   A4
+*******************************************************
+DATA 9 CSC523F24Assn1Student2 CLASSIFIER DecisionTreeGini TRAIN # 2500 TEST # 2500 kappa 0.166667 Correct 500 %correct 0.200000
+ATTRIBUTES FOR DATA 9['Mean', 'Hmean', 'Median', 'Pstdev', 'Pvariance', 'P25', 'P50', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+   P0   P1   P2   P3   P4
+    0    0    0    0    0   A0
+    0  500    0    0    0   A1
+    0    0    0 1000    0   A2
+    0    0    0    0    0   A3
+ 1000    0    0    0    0   A4
+*******************************************************
+DATA 10 CSC523F24Assn1Student2 CLASSIFIER GaussianNB TRAIN # 2500 TEST # 2500 kappa 0.166667 Correct 500 %correct 0.200000
+ATTRIBUTES FOR DATA 10['Mean', 'Hmean', 'Median', 'Pstdev', 'Pvariance', 'P25', 'P50', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+   P0   P1   P2   P3   P4
+    0    0    0    0    0   A0
+    0  500    0    0    0   A1
+    0    0    0 1000    0   A2
+    0    0    0    0    0   A3
+    0    0    0 1000    0   A4
+*******************************************************
+DATA 11 CSC523F24Assn1Student2 CLASSIFIER RandomForestClassifier TRAIN # 2500 TEST # 2500 kappa 0.166667 Correct 500 %correct 0.200000
+ATTRIBUTES FOR DATA 11['Mean', 'Hmean', 'Median', 'Pstdev', 'Pvariance', 'P25', 'P50', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+   P0   P1   P2   P3   P4
+    0    0    0    0    0   A0
+    0  500    0    0    0   A1
+    0    0    0 1000    0   A2
+    0    0    0    0    0   A3
+    0    0    0 1000    0   A4
+*******************************************************
+DATA 12 CSC523F24Assn1Student2 CLASSIFIER BaggingClassifier TRAIN # 2500 TEST # 2500 kappa 0.166667 Correct 500 %correct 0.200000
+ATTRIBUTES FOR DATA 12['Mean', 'Hmean', 'Median', 'Pstdev', 'Pvariance', 'P25', 'P50', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+   P0   P1   P2   P3   P4
+    0    0    0    0    0   A0
+    0  500    0    0    0   A1
+    0    0    0 1000    0   A2
+    0    0    0    0    0   A3
+    0    0    0 1000    0   A4
+*******************************************************
+DATA 13 CSC523F24Assn1Student2 CLASSIFIER AdaBoostClassifier TRAIN # 2500 TEST # 2500 kappa 0.166667 Correct 500 %correct 0.200000
+ATTRIBUTES FOR DATA 13['Mean', 'Hmean', 'Median', 'Pstdev', 'Pvariance', 'P25', 'P50', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+   P0   P1   P2   P3   P4
+    0    0    0    0    0   A0
+    0  500    0    0    0   A1
+    0    0    0 1000    0   A2
+    0    0    0    0    0   A3
+ 1000    0    0    0    0   A4
+*******************************************************
+DATA 14 CSC523F24Assn1MinAttr CLASSIFIER DecisionTreeEntropy TRAIN # 2500 TEST # 2500 kappa 1.000000 Correct 2500 %correct 1.000000
+ATTRIBUTES FOR DATA 14['Median', 'Pstdev', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0   0 487  A4
+*******************************************************
+DATA 15 CSC523F24Assn1MinAttr CLASSIFIER DecisionTreeGini TRAIN # 2500 TEST # 2500 kappa 1.000000 Correct 2500 %correct 1.000000
+ATTRIBUTES FOR DATA 15['Median', 'Pstdev', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0   0 487  A4
+*******************************************************
+DATA 16 CSC523F24Assn1MinAttr CLASSIFIER GaussianNB TRAIN # 2500 TEST # 2500 kappa 1.000000 Correct 2500 %correct 1.000000
+ATTRIBUTES FOR DATA 16['Median', 'Pstdev', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0   0 487  A4
+*******************************************************
+DATA 17 CSC523F24Assn1MinAttr CLASSIFIER RandomForestClassifier TRAIN # 2500 TEST # 2500 kappa 1.000000 Correct 2500 %correct 1.000000
+ATTRIBUTES FOR DATA 17['Median', 'Pstdev', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0   0 487  A4
+*******************************************************
+DATA 18 CSC523F24Assn1MinAttr CLASSIFIER BaggingClassifier TRAIN # 2500 TEST # 2500 kappa 1.000000 Correct 2500 %correct 1.000000
+ATTRIBUTES FOR DATA 18['Median', 'Pstdev', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0   0 487  A4
+*******************************************************
+DATA 19 CSC523F24Assn1MinAttr CLASSIFIER AdaBoostClassifier TRAIN # 2500 TEST # 2500 kappa 1.000000 Correct 2500 %correct 1.000000
+ATTRIBUTES FOR DATA 19['Median', 'Pstdev', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0   0 487  A4
+*******************************************************
+DATA 20 CSC523F24Assn1Tiny CLASSIFIER DecisionTreeEntropy TRAIN # 10 TEST # 2500 kappa 0.887404 Correct 2275 %correct 0.910000
+ATTRIBUTES FOR DATA 20['Median', 'Pstdev', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0 225 262  A4
+*******************************************************
+DATA 21 CSC523F24Assn1Tiny CLASSIFIER DecisionTreeGini TRAIN # 10 TEST # 2500 kappa 0.887404 Correct 2275 %correct 0.910000
+ATTRIBUTES FOR DATA 21['Median', 'Pstdev', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0 225 262  A4
+*******************************************************
+DATA 22 CSC523F24Assn1Tiny CLASSIFIER GaussianNB TRAIN # 10 TEST # 2500 kappa 0.472339 Correct 1442 %correct 0.576800
+ATTRIBUTES FOR DATA 22['Median', 'Pstdev', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+  35 485   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 415  97   0  A2
+   0   0   0 501   0  A3
+   0   0   0 476  11  A4
+*******************************************************
+DATA 23 CSC523F24Assn1Tiny CLASSIFIER RandomForestClassifier TRAIN # 10 TEST # 2500 kappa 0.956980 Correct 2414 %correct 0.965600
+ATTRIBUTES FOR DATA 23['Median', 'Pstdev', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0  86 401  A4
+*******************************************************
+DATA 24 CSC523F24Assn1Tiny CLASSIFIER BaggingClassifier TRAIN # 10 TEST # 2500 kappa 0.698116 Correct 1894 %correct 0.757600
+ATTRIBUTES FOR DATA 24['Median', 'Pstdev', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+   0 520   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0  86 401  A4
+*******************************************************
+DATA 25 CSC523F24Assn1Tiny CLASSIFIER AdaBoostClassifier TRAIN # 10 TEST # 2500 kappa 0.772660 Correct 2046 %correct 0.818400
+ATTRIBUTES FOR DATA 25['Median', 'Pstdev', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0 454  33  A4
+*******************************************************
+DATA 26 CSC523F24Assn1Tiny CLASSIFIER KNeighborsClassifier1 TRAIN # 10 TEST # 2500 kappa 1.000000 Correct 2500 %correct 1.000000
+ATTRIBUTES FOR DATA 26['Median', 'Pstdev', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+ 520   0   0   0   0  A0
+   0 480   0   0   0  A1
+   0   0 512   0   0  A2
+   0   0   0 501   0  A3
+   0   0   0   0 487  A4
+*******************************************************
+DATA 27 CSC523F24Assn1Tiny CLASSIFIER KNeighborsClassifier5 TRAIN # 10 TEST # 2500 kappa 0.000000 Correct 480 %correct 0.192000
+ATTRIBUTES FOR DATA 27['Median', 'Pstdev', 'P75'] -> Distribution
+class labels, Cn for Class, An for Actual, Pn for Predicted
+[['C0: uniform'],
+['C1: bimodal'],
+['C2: revexponential'],
+['C3: normal'],
+['C4: exponential']]
+
+  P0  P1  P2  P3  P4
+   0 520   0   0   0  A0
+   0 480   0   0   0  A1
+   0 512   0   0   0  A2
+   0 501   0   0   0  A3
+   0 487   0   0   0  A4

@@ -1,0 +1,16 @@
+ModelKey:
+	KMeans_4
+ModelType:
+	cluster
+TargetAttr:
+	tfreq
+TrainingFile:
+	./tempDataFiles/inFreqType.arff
+TestingFile:
+	None
+NumTrain:
+	5400
+NumTest:
+	0
+ModelResults:
+	None

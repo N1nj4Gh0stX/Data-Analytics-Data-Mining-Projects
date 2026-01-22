@@ -1,0 +1,21 @@
+DATA 4 wavetypeAll CLASSIFIER baggingClassifier TRAIN # 2700 TEST # 2700 kappa 1.000000 Correct 2700 %correct 1.000000
+DATA 2 wavetypeAll CLASSIFIER randomForestClassifier TRAIN # 2700 TEST # 2700 kappa 1.000000 Correct 2700 %correct 1.000000
+DATA 1 wavetypeAll CLASSIFIER decisionTreeEntropy TRAIN # 2700 TEST # 2700 kappa 1.000000 Correct 2700 %correct 1.000000
+DATA 19 wavetypeFilter_3 CLASSIFIER decisionTreeEntropy_maxdepth=3 TRAIN # 900 TEST # 900 kappa 1.000000 Correct 900 %correct 1.000000
+DATA 18 wavetypeFilter_2 CLASSIFIER decisionTreeEntropy_maxdepth=3 TRAIN # 900 TEST # 900 kappa 1.000000 Correct 900 %correct 1.000000
+DATA 17 wavetypeFilter_1 CLASSIFIER decisionTreeEntropy_maxdepth=3 TRAIN # 900 TEST # 900 kappa 1.000000 Correct 900 %correct 1.000000
+DATA 7 wavetypeAll CLASSIFIER decisionTreeEntropy_maxdepth=5 TRAIN # 2700 TEST # 2700 kappa 0.997777 Correct 2695 %correct 0.998148
+DATA 14 wavetypeMinAttr CLASSIFIER baggingClassifier TRAIN # 2700 TEST # 2700 kappa 0.997333 Correct 2694 %correct 0.997778
+DATA 6 wavetypeAll CLASSIFIER knnClassifier1 TRAIN # 2700 TEST # 2700 kappa 0.990221 Correct 2678 %correct 0.991852
+DATA 8 wavetypeAll CLASSIFIER decisionTreeEntropy_maxdepth=4 TRAIN # 2700 TEST # 2700 kappa 0.981331 Correct 2658 %correct 0.984444
+DATA 9 wavetypeAll CLASSIFIER decisionTreeEntropy_maxdepth=3 TRAIN # 2700 TEST # 2700 kappa 0.973769 Correct 2641 %correct 0.978148
+DATA 11 wavetypeMinAttr CLASSIFIER decisionTreeEntropy_maxdepth=3 TRAIN # 2700 TEST # 2700 kappa 0.973769 Correct 2641 %correct 0.978148
+DATA 12 wavetypeMinAttr CLASSIFIER randomForestClassifier_maxdepth=3 TRAIN # 2700 TEST # 2700 kappa 0.955983 Correct 2601 %correct 0.963333
+DATA 20 duplicateAllAttr CLASSIFIER decisionTreeEntropy_maxdepth=3 TRAIN # 2700 TEST # 2700 kappa 0.945528 Correct 2602 %correct 0.963704
+DATA 16 wavetypeMinAttr CLASSIFIER knnClassifier1 TRAIN # 2700 TEST # 2700 kappa 0.901328 Correct 2478 %correct 0.917778
+DATA 3 wavetypeAll CLASSIFIER gaussianNB TRAIN # 2700 TEST # 2700 kappa 0.844595 Correct 2350 %correct 0.870370
+DATA 13 wavetypeMinAttr CLASSIFIER gaussianNB TRAIN # 2700 TEST # 2700 kappa 0.840904 Correct 2342 %correct 0.867407
+DATA 10 wavetypeAll CLASSIFIER decisionTreeEntropy_maxdepth=2 TRAIN # 2700 TEST # 2700 kappa 0.591985 Correct 1780 %correct 0.659259
+DATA 15 wavetypeMinAttr CLASSIFIER adaBoostClassifier TRAIN # 2700 TEST # 2700 kappa 0.222164 Correct 949 %correct 0.351481
+DATA 5 wavetypeAll CLASSIFIER adaBoostClassifier TRAIN # 2700 TEST # 2700 kappa 0.202256 Correct 901 %correct 0.333704
+

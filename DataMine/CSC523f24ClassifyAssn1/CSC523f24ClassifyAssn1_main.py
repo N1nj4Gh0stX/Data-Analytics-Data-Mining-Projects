@@ -1,0 +1,516 @@
+# * /************************************************************/
+# * Author:             Dale E. Parson and STUDENT NAME
+# * Creation Date:      Augusr 14, 2024
+# * Due Date:           ???
+# * Course:             CSC523 Advanced Scripting for Data Science
+# * Professor Name:     Dr. Dale E. Parson
+# * STUDENT Name:       
+# * Assignment:         Introductory classification problem
+# * Filename:           CSC523f24ClassifyAssn1_main.py
+# * Purpose:            Introduce students to classification in sklearn
+# * See: CSC523 spec file TBD.
+# * See: https://faculty.kutztown.edu/parson/fall2024/CSC558F24Assn1Handout.html
+# * /************************************************************/
+
+
+from arfflib_3_5 import wekaCorrelationCoefficent, kappa
+import sys
+import os
+import math     # math.sqrt
+from datetime import datetime   # needed for datetime.now() timing
+import numpy as np
+from pprint import pformat
+from sklearn.metrics import mean_squared_error, mean_absolute_error
+from sklearn.metrics import confusion_matrix
+from scipy.stats import pearsonr # Continuous-valued correlation coefficient.
+try:
+    from scipy.stats import PearsonRConstantInputWarning
+except:
+    pass
+from statistics import mean, median, pstdev 
+from sklearn.tree import export_text # These 3 needed for printing trees
+from sklearn.tree import DecisionTreeClassifier
+from sklearn.tree import DecisionTreeRegressor
+# ERROR METRICS
+# https://scikit-learn.org/stable/modules/classes.html#module-sklearn.metrics
+# https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_squared_error.html
+# https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_absolute_error.html
+# https://docs.scipy.org/doc/scipy-0.15.1/reference/generated/scipy.stats.pearsonr.html
+# https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.PearsonRConstantInputWarning.html
+
+structureOutputFile = None  # opened in __main__ for ML model structures
+summaryOutputFile = None  # opened in __main__ for ML timed model structures
+
+__printSequenceNumber__ = 0
+def printRegressionResults(dataName, regressorName,
+    numberTrainingInstances, numberTestInstances, analyzeTimeDelta,
+    correlationCoefficient, meanSquaredError, meanAbsoluteError,
+    targetAttributeName, nontargetNames, regressor, model,
+    tagStats, modelStats):
+    '''
+    Parson supplied this function, with calls supplying
+    the parameters:
+    1. dataName is the unique name of the training dataset that
+        encodes any attribute derivation as a mnemonic string that
+        identifies this data from any other data in the current run.
+    2. regressorName example is like 'DummyRegressor(YOURARGS)',
+       'DecisionTreeRegressor(YOURARGS'), etc., defined in 
+       the generator module.
+    3&4. numberTrainingInstances and numberTestInstances are self-
+       explanatory.
+    5. analyzeTimeDelta is found by saving datetime.now()'s return
+       value in a local variable start at the start of analyzeRegression(),
+       and then passing (datetime.now() - that variable) as this
+       argument. It is used only to report search times to global
+       structureOutputFile.
+    6. correlationCoefficient is the arfflib_3_3.'s
+       wekaCorrelationCoefficent(tagged tnoign, predicted)
+       within analyzeRegression. scipy.stats.pearsonr() chokes
+       on constant-valued targets from DummyRegressor.
+    7. meanSquaredError is the metrics.mean_squared_error().
+    8. meanAbsoluteError is the metrics.mean_absolute_error().
+    9. targetAttributeName is the name of the target attribute.
+    10. nontargetNames are the non-target labels from analyzeClassification()'s
+       nontargetNames parameters.
+    11. regressor is the actual regressor for it has been trained
+       (regressor.fit() has completed), used to print regressor structure
+       where appropriate.
+    12. model is the learned model returned by regressor.fit(...).
+    13 & 14. tagStats and modelStats are each a list of
+        [min, max, mean, median, pstdev] for the tagged target attributes
+        and predicted target attributes contriburing to correlationCoefficient,
+        meanSquaredError, and meanAbsoluteError.
+    '''
+    global __printSequenceNumber__
+    __printSequenceNumber__ += 1
+    if '/' in dataName:         # Path to an ARFF or CSV file name.
+        dataName = dataName.split('/')
+        dataName = dataName[-1].strip() # basename
+    border = '*******************************************************'
+    # print(border)
+    summaryOutputFile.write(border + '\n')
+    CC = (("%.6f" % correlationCoefficient)
+        if (isinstance(correlationCoefficient,float)
+            or isinstance(correlationCoefficient,int)) else "None")
+    rootMeanSquaredError = math.sqrt(meanSquaredError) # reported by Weka
+    # print("DATA " + str(__printSequenceNumber__),
+    summaryOutputFile.write(  # "TIME " + str(analyzeTimeDelta) + ' ' +
+        "DATA " + str(__printSequenceNumber__)
+        + " " + dataName + " REGRESSOR "
+        + regressorName + " TRAIN # " + str(numberTrainingInstances)
+        + " TEST # " + str(numberTestInstances) 
+        + " CC " + str(CC)
+        + " RMSQE " + ("%.6f" % rootMeanSquaredError)
+        + " MABSE " + ("%.6f" % meanAbsoluteError)
+        + " AMN " + ("%.2f" % tagStats[0])
+        + " PMN " + ("%.2f" % modelStats[0])
+        + " AMX " + ("%.2f" % tagStats[1])
+        + " PMX " + ("%.2f" % modelStats[1])
+        + " AVG " + ("%.2f" % tagStats[2])
+        + " PVG " + ("%.2f" % modelStats[2])
+        + " AMD " + ("%.2f" % tagStats[3])
+        + " PMD " + ("%.2f" % modelStats[3])
+        + " ASD " + ("%.2f" % tagStats[4])
+        + " PSD " + ("%.2f" % modelStats[4])
+        + '\n')
+    summaryOutputFile.write("ATTRIBUTES FOR DATA "
+        + str(__printSequenceNumber__) + ' ' + str(nontargetNames)
+        + " -> " + str(targetAttributeName) + '\n') 
+    structureOutputFile.write(border + '\n')
+    structureOutputFile.write("TIME " + str(analyzeTimeDelta)
+        + " DATA " + str(__printSequenceNumber__)
+        + " " + dataName + " REGRESSOR "
+        + regressorName + " TRAIN # " + str(numberTrainingInstances)
+        + " TEST # " + str(numberTestInstances) 
+        + " CC " + str(CC)
+        + " RMSQE " + ("%.6f" % rootMeanSquaredError)
+        + " MABSE " + ("%.6f" % meanAbsoluteError)
+        + " AMN " + ("%.2f" % tagStats[0])
+        + " PMN " + ("%.2f" % modelStats[0])
+        + " AMX " + ("%.2f" % tagStats[1])
+        + " PMX " + ("%.2f" % modelStats[1])
+        + " AVG " + ("%.2f" % tagStats[2])
+        + " PVG " + ("%.2f" % modelStats[2])
+        + " AMD " + ("%.2f" % tagStats[3])
+        + " PMD " + ("%.2f" % modelStats[3])
+        + " ASD " + ("%.2f" % tagStats[4])
+        + " PSD " + ("%.2f" % modelStats[4])
+        + '\n')
+    summaryOutputFile.write(border + '\n')
+    # The rest is coefficient & tree plotting that works only for
+    # LinearRegression and trees.
+    try:
+        coef = regressor.coef_
+        structureOutputFile.write(targetAttributeName + ' = \n')
+        for i in range(0, len(coef)):
+            structureOutputFile.write('    ')
+            if i > 0:
+                structureOutputFile.write('+ ')
+            if i < len(nontargetNames):
+                structureOutputFile.write(("%.12f" % coef[i]) + ' * '
+                    + nontargetNames[i] + '\n')
+            else:
+                structureOutputFile.write(("%.12f" % coef[i]) + '\n')
+        structureOutputFile.write('    + ' + ("%.12f" % regressor.intercept_)
+            + '\n')
+    except Exception as nocoef:   # not a LinearRegression
+        # print("DEBUG nocoef", nocoef)
+        pass
+    try:
+        treestructure = export_text(model,feature_names=nontargetNames,
+            show_weights=False, max_depth=1000)
+        # sklearn.tree.export_text
+        structureOutputFile.write(str(treestructure.count('\n'))
+            + ' LINES IN REGRESSOR TREE\n')
+        structureOutputFile.write(targetAttributeName + ' = \n')
+        structureOutputFile.write(treestructure)
+    except Exception as notree:
+        if isinstance(model, DecisionTreeRegressor): # flaky data
+            print("ERROR IN PRINTING TREE", notree)
+        pass
+
+def analyzeRegression(dataName, regressorName, regressor,
+    nontargetDATAtrain, targetDATAtrain,
+    nontargetDATAtest, targetDATAtest,
+    nontargetNames, targetName):
+    '''
+    The workhorse of machine learning that takes a dataset + regressor
+    combination, learns & tests the correlations, and calls
+    printRegressionResults() to output results to sys.stdout (standard output)
+    and structureOutputFile in a predefined order for text diffing.
+    dataName is the unique name of the training dataset that
+        encodes any attribute derivation as a mnemonic string that
+        identifies this data from any other data in the current run.
+    regressorName example is like 'DummyRegressor(YOURARGS)',
+        'DecisionTreeRegressor(YOURARGS)', etc., defined in global
+        list REGRESSORLIST, which is set above function analyze().
+    regressor is the actual regressor object that has been .fit().
+    nontargetDATAtrain is the training data without the target attribute.
+    targetDATAtrain is the raveled training column with only the target
+        attribute, as a list positionally parallel to nontargetDATAtrain.
+    nontargetDATAtest is the test data without the target attribute.
+    targetDATAtest is the raveled test column with only the target
+        attribute, as a list positionally parallel to nontargetDATAtest.
+    nontargetNames give the names for all attributes in
+        the dataset except targetName.
+    targetName is the parameter bound to 'tnoign' target attribute name.
+    Return value is the correlation coeffcient.
+    '''
+    startTime = datetime.now()
+
+    # Train (fit()) the regressor to the training data
+    # and training tags.
+    model = regressor.fit(nontargetDATAtrain, targetDATAtrain)
+
+    # TEST (.predict()) THE TEST DATASET
+    # AGAINST THE TRAINED MODEL.
+    predictTargetValues = regressor.predict(nontargetDATAtest) # TESTING!
+
+    # Invoke, on separate command lines,
+    # mean_squared_error() and mean_absolute_error() from sklearn.metrics,
+    # and wekaCorrelationCoefficent(), as imported from arfflib_3_3,
+    # each returning its result as a float value.
+    # Each takes two arguments, the expected test data target values as
+    # passed in an argument to analyzeRegression(), and the predicted
+    # target values as returned by predict().
+
+    # Then call printRegressionResults() with the correct
+    # arguments, to print the results for this data-regressor pair.
+    # printRegressionResults's analyzeTimeDelta parameter is
+    # (datetime.now() - startTime).
+    # https://scikit-learn.org/stable/modules/classes.html#module-sklearn.metrics
+    # https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_squared_error.html
+    # https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mean_absolute_error.html
+    MSE = mean_squared_error(targetDATAtest, predictTargetValues)
+    MAE = mean_absolute_error(targetDATAtest, predictTargetValues)
+    CC = wekaCorrelationCoefficent(targetDATAtest,
+            predictTargetValues)
+    targetDATAtestStats = [
+        round(min(targetDATAtest),2),
+        round(max(targetDATAtest),2),
+        round(mean(targetDATAtest),2),
+        round(median(targetDATAtest),2),
+        round(pstdev(targetDATAtest),2)
+    ]
+    predictTargetValuesStats = [
+        round(min(predictTargetValues),2),
+        round(max(predictTargetValues),2),
+        round(mean(predictTargetValues),2),
+        round(median(predictTargetValues),2),
+        round(pstdev(predictTargetValues),2)
+    ]
+    # print("DEBUG CC", CC, type(CC)) # , type(targetDATAtest), type(predictTargetValues), targetDATAtest, predictTargetValues) ; # sys.stdout.flush()
+
+    printRegressionResults(dataName, regressorName,
+        len(nontargetDATAtrain), len(nontargetDATAtest),
+        (datetime.now() - startTime),
+        CC, MSE, MAE, targetName, nontargetNames, regressor, model,
+            targetDATAtestStats, predictTargetValuesStats)
+
+    return CC
+
+def printClassificationResults(dataName, classifierName,
+    numberTrainingInstances, numberTestInstances,
+    numberCorrect, percentCorrect, kappaValue,
+    classLabels, nonclassNames, confusionMatrix, classifier, targetName,
+    model):
+    '''
+    Parameters:
+    1. dataName is unique name for dataset.
+    2. classifierName example is like 'DummyClassifier(YOURARGS)',
+       'DecisionTreeClassifier(YOURARGS', etc., defined in global
+       list CLASSIFIERLIST, which is set above function analyze().
+    3. numberTrainingInstances and numberTestInstances are self-
+       explanatory.
+    4. numberCorrect, percentCorrect, kappaValue are values
+       returned by module arfflib_3_3 function kappa(),
+       see your assignment 2.
+    5. classLabels are the target-attribute labels from analyzeClassification()'s
+       classValueSet parameter.
+    6. nonclassNames are the non-target-attribute labels from
+       analyzeClassification()'s nonTargetNames parameters.
+    7. confusionMatrix is the confusion matrix from this test,
+       see ~parson/DataMine/CSC523f23TimeSeriesAssn4_main.py's
+       call to sklearn.metric's confusion_matrix function, see
+       ~parson/DataMine/CSC523f23TimeSeriesAssn4_main.py.
+    8. classifier is the actual classifier for it has been trainined
+       (classifier.fit() has completed), used to print a JPEG
+       decision Tree where appropriate.
+    9. targetName is the target attribute's name
+    10. model is the learned model returned by classifier.fit(...).
+    '''
+    global __printSequenceNumber__
+    __printSequenceNumber__ += 1
+    if '/' in dataName:
+        dataName = dataName.split('/')
+        dataName = dataName[-1].strip() # basename
+    border = '*******************************************************'
+    # print(border)
+    summaryOutputFile.write(border + '\n')
+    # Do the single line print, then labels & confusion matrix.
+    # A single line, while long, makes sorting on kappa & egrep better.
+#   print("DATA " + str(__printSequenceNumber__),
+#       dataName, "CLASSIFIER", classifierName,
+#       "TRAIN #", numberTrainingInstances, "TEST #", numberTestInstances,
+#       "Correct", numberCorrect, "%correct", "%.6f" % percentCorrect,
+#       "kappa", "%.6f" % kappaValue)
+    summaryOutputFile.write("DATA " + str(__printSequenceNumber__)
+        + " " + dataName + " " + "CLASSIFIER "
+        + classifierName + " TRAIN # " + str(numberTrainingInstances)
+        + " TEST # " + str(numberTestInstances) 
+        + " kappa " + ("%.6f" % kappaValue)
+        + " Correct " + str(numberCorrect)
+        + " %correct " + ("%.6f" % percentCorrect) + '\n')
+    summaryOutputFile.write("ATTRIBUTES FOR DATA "
+        + str(__printSequenceNumber__) + str(nonclassNames)
+        + " -> " + str(targetName) + '\n') 
+    structureOutputFile.write(border + '\n')
+    structureOutputFile.write("DATA " + str(__printSequenceNumber__)
+        + " " + dataName + " " + "CLASSIFIER "
+        + classifierName + " TRAIN # " + str(numberTrainingInstances)
+        + " TEST # " + str(numberTestInstances) 
+        + " kappa " + ("%.6f" % kappaValue) 
+        + " Correct " + str(numberCorrect)
+        + " %correct " + ("%.6f" % percentCorrect) + '\n')
+    # TODO: confusionMatrix output inspired by R. Elwards formatting
+    # np.arrays do not work well with pformat so: microsurgery
+    # Parson's tweaks are to restrict output width as much as possible
+    if classLabels!= None:
+        labels = [['C' + str(i) + ': '+ str(classLabels[i])] # C is class
+            for i in range(0,len(classLabels))]
+        summaryOutputFile.write(
+            "class labels, Cn for Class, An for Actual, Pn for Predicted\n"
+            + pformat(labels,indent=0) + '\n\n')
+        matrix = [['P' + str(i) for i in range(0,len(classLabels))]]
+        strlen = len('P' + str(len(classLabels)-1))
+        for i in range(0, len(confusionMatrix)):
+            row = []
+            for j in range(0, len(confusionMatrix[i])):
+                row.append(str(confusionMatrix[i][j]))
+                strlen = max(strlen, len(row[-1]))
+            row.append('A' + str(i))
+            matrix.append(row)
+        strlen += 1 # Add a space in front of the longest entries.
+        for i in range(0, len(matrix)):
+            for j in range(0, len(matrix[i])):
+                prefixlen = strlen - len(matrix[i][j])
+                matrix[i][j] = (' ' * prefixlen) + matrix[i][j]
+        for row in matrix:
+            for col in row:
+                summaryOutputFile.write(col)
+            summaryOutputFile.write('\n')
+    else:
+        summaryOutputFile.write("class labels=None" + '\n')
+    try:
+        treestructure = export_text(model,feature_names=nonclassNames,
+            show_weights=False, max_depth=1000)
+        # sklearn.tree.export_text
+        structureOutputFile.write(str(treestructure.count('\n'))
+            + ' LINES IN CLASSIFIER TREE\n')
+        structureOutputFile.write(targetName + ' = \n')
+        structureOutputFile.write(treestructure)
+        # print("DEBUG SOMETREE")
+        # structureOutputFile.write('DEBUG SOMETREE\n')
+    except Exception as notree:
+        if isinstance(model, DecisionTreeClassifier): # flaky data
+            print("ERROR IN PRINTING TREE", notree)
+        pass
+
+def analyzeClassification(dataName, classifierName, classifier,
+    nontargetDATAtrain, targetDATAtrain,
+    nontargetDATAtest, targetDATAtest, nontargetNames, targetName,
+    targetValues=None):
+    '''
+    The workhorse of machine learning that takes a dataset + regressor
+    combination, learns & tests the correlations, and calls
+    printClassificationResults() to output results to sys.stdout
+    and structureOutputFile in a predefined order for text diffing.
+    dataName is the unique name of the training dataset that
+        encodes any attribute derivation as a mnemonic string that
+        identifies this data from any other data in the current run.
+    classifierName example is like 'DummyClassifier(YOURARGS)',
+        'DecisionTreeClassifier(YOURARGS)', etc.
+    classifier is the actual classifier object that has been .fit().
+    nontargetDATAtrain is the training data without the target attribute.
+    targetDATAtrain is the raveled training column with only the target
+        attribute, as a list positionally parallel to nontargetDATAtrain.
+    nontargetDATAtest is the test data without the target attribute.
+    targetDATAtest is the raveled test column with only the target
+        attribute, as a list positionally parallel to nontargetDATAtest.
+    nontargetNames give the names for all attributes in
+        the dataset except targetName.
+    targetName is the parameter bound to 'tnoign' target attribute name.
+    targetValues is the option list of the nominal values for the target
+        attribute for ordering the confustion matrix, None for default order.
+    Return value is the kappa.
+    '''
+    # Train (fit()) the classifier to the training data
+    # and tags per assignment 2's call to regressor.fit using classfier.
+    model = classifier.fit(nontargetDATAtrain, targetDATAtrain)
+
+    # Per assignment 2 call to classifier.predict,
+    # TEST (.predict()) THE TEST DATASET AGAINST THE TRAINED MODEL
+    predictTargetValues = classifier.predict(nontargetDATAtest) # TESTING!
+
+    # print("DEBUG Class targetDATAtrain", pformat(targetDATAtrain))
+    # print("DEBUG Class predictTargetValues", pformat([v for v in predictTargetValues]))
+    # sys.stdout.flush()
+
+    # Extract confusion_matrix() and kappa():
+    # EXTRACT ACCURACY (KAPPA) FOR NOMINAL CLASS PREDICTION
+    # First call confusion_matrix() with the correct 3 arguments
+    # to get the confusion matrix. For confusion_matrix()'s third,
+    # label argument use: labels=classValueSet
+    # Then use arfflib_3_3 kappa function to also get %correct, etc.
+
+    # Then call printClassificationResults(), with the correct
+    # arguments, to print the results for this data-classifier pair.
+    matrix = confusion_matrix(targetDATAtest, predictTargetValues,
+        labels=targetValues)
+
+    kapp, percentcorrect, numberCorrect, percentincorrect, numberIncorrect = \
+        kappa(matrix)
+
+    printClassificationResults(dataName, classifierName,
+        len(targetDATAtrain), len(targetDATAtest), numberCorrect,
+        percentcorrect, kapp, targetValues, nontargetNames, matrix,
+        classifier, targetName, model)
+    return kapp
+
+__usage__ =     \
+    "USAGE: python CSC523f23TimeSeriesAssn4_main.py TRACEFILE.txt MODELDETAILED.txt MODELSUMMARY.txt GENERATOR_MODULENAME CSVINPUTFILE[S]..."
+if __name__ == '__main__':
+    '''
+    1. Verify command line arguments.
+    2. Exec import the generate function from MODULENAME.
+    3. Open MODELPRINTOUT.txt into structureOutputFile for detailed trace.
+    4. Iterate of generator's 12-tuple returned from it by yield.
+    4a. Test that dataName + '_' + classifierName composite key is unique.
+    4b. Call analyzeRegression or analyzeClassification
+        with generator's arguments.
+    4c. Save returned accuracy in generator's accuracyList
+        if it is non-None.
+    '''
+    if len(sys.argv) < 6:
+        sys.stderr.write(__usage__ + '\n')
+        sys.exit(1)
+    command = 'from ' + sys.argv[4] + ' import generate'
+    exec(command)
+    generator = generate(sys.argv[1], sys.argv[5:])
+    structureOutputFile = open(sys.argv[2], 'w', newline='');
+    summaryOutputFile = open(sys.argv[3], 'w', newline='')
+    dataModelKeyCheck = {}
+    dataModelKeyPosition = -1
+    for modelType, dataName, regressorName, regressor,                         \
+        nontargetDATAtrain, targetDATAtrain,                        \
+        nontargetDATAtest, targetDATAtest,                          \
+        nontargetNames, targetATTR, classifierLabels, accuracyList \
+            in generator:
+        try:    # STUDENT ADDED THIS AS A DEBUGGING AID
+            # print(dataName)
+            dataModelKeyPosition += 1
+            compositeKey = dataName + '_' + regressorName
+            if compositeKey in dataModelKeyCheck.keys():
+                # Retain unique ID for debugging & result simplication.
+                raise ValueError('ERROR, duplicate dataName_regressorName: '
+                    + compositeKey)
+            dataModelKeyCheck[compositeKey] = dataModelKeyPosition
+            if modelType == 'regressor':
+                if not (isinstance(targetDATAtrain[0],float)
+                    or isinstance(targetDATAtrain[0],int)):
+                    raise ValueError('ERROR, target training data not numeric '
+                        + str(targetDATAtrain[0]) + ' '
+                        + str(type(targetDATAtrain[0])))
+                if not (isinstance(targetDATAtest[0],float)
+                    or isinstance(targetDATAtest[0],int)):
+                    raise ValueError('ERROR, target testing data not numeric '
+                        + str(targetDATAtest[0]) + ' '
+                        + str(type(targetDATAtest[0])))
+                accuracy = analyzeRegression(
+                    dataName, regressorName, regressor,
+                    nontargetDATAtrain, targetDATAtrain,
+                    nontargetDATAtest, targetDATAtest,
+                    nontargetNames, targetATTR)
+            elif modelType == 'classifier':
+                if not (isinstance(targetDATAtrain[0],str)):
+                    raise ValueError('ERROR, target training data not string '
+                        + str(targetDATAtrain[0]) + ' '
+                        + str(type(targetDATAtrain[0])))
+                if not (isinstance(targetDATAtest[0],str)):
+                    raise ValueError('ERROR, target testing data not string '
+                        + str(targetDATAtest[0]) + ' '
+                        + str(type(targetDATAtest[0])))
+                accuracy = analyzeClassification(
+                    dataName, regressorName, regressor,
+                    nontargetDATAtrain, targetDATAtrain,
+                    nontargetDATAtest, targetDATAtest,
+                    nontargetNames, targetATTR, classifierLabels)
+            else:
+                raise ValueError('ERROR, Unknown modelType: '
+                    + str(modelType))
+            if accuracyList != None:
+                accuracyList.append(accuracy)
+        except Exception as oops:
+            sys.stderr.write("\nERROR TYPE " + str(type(oops)) + '\n'
+                + str(oops)
+                + '\n     modelType: ' + str(modelType)
+                + '\n     dataName: ' + str(dataName)
+                + '\n     regressorName: ' + str(regressorName)
+                + '\n     regressor: ' + str(regressor)
+                + '\n     len(nontargetDATAtrain): '
+                    + str(len(nontargetDATAtrain))
+                + '\n     len(targetDATAtrain): '
+                    + str(len(targetDATAtrain))
+                + '\n     len(nontargetDATAtest): '
+                    + str(len(nontargetDATAtest))
+                + '\n     len(targetDATAtest): '
+                    + str(len(targetDATAtest))
+                + '\n     targetATTR: ' + str(targetATTR)
+                + '\n     classifierLabels:\n'
+                + pformat(classifierLabels,indent=8)
+                + '\n     nontargetNames:\n'
+                + pformat(nontargetNames,indent=8) + '\n')
+            sys.stderr.flush()
+            raise oops
+    structureOutputFile.close()
+    summaryOutputFile.close()

@@ -1,0 +1,51 @@
+ModelKey:
+	M5PNode2500
+ModelType:
+	regress
+TargetAttr:
+	tfreq
+TrainingFile:
+	./tempDataFiles/inFreqType.arff
+TestingFile:
+	./tempDataFiles/inFreqType.arff
+NumTrain:
+	5400
+NumTest:
+	5400
+ModelResults:
+	Regress(Target=tfreq, pearsonr=0.9536, MAE=0.0691, RMSE=0.0875, RAE=27.5206, RRSE=30.0993, Instances=5400, NumberLeavesRules=4, TreeSize=None, TreeDepth=1, ModelText=Options: -M 2500.0 -num-decimal-places 4 
+	=== Classifier model (full training set) ===
+	M5 pruned model tree:
+	(using smoothed linear models)
+	ampl21 <= 0 : 
+	|   ampl15 <= 0 : LM1 (1541/37.458%)
+	|   ampl15 >  0 : LM2 (1289/28.884%)
+	ampl21 >  0 : 
+	|   ampl32 <= 0 : LM3 (1101/22.863%)
+	|   ampl32 >  0 : LM4 (1469/27.307%)
+	LM num: 1
+	tfreq = 
+		-0.0047 * ampl15 
+		- 0.002 * ampl21 
+		- 0.0021 * ampl32 
+		+ 0.8495
+	LM num: 2
+	tfreq = 
+		-0.0055 * ampl15 
+		- 0.002 * ampl21 
+		- 0.0021 * ampl32 
+		+ 0.6013
+	LM num: 3
+	tfreq = 
+		-0.0006 * ampl15 
+		- 0.0022 * ampl21 
+		- 0.0063 * ampl32 
+		+ 0.3801
+	LM num: 4
+	tfreq = 
+		-0.0006 * ampl15 
+		- 0.0022 * ampl21 
+		- 0.0053 * ampl32 
+		+ 0.1392
+	Number of Rules : 4
+	)

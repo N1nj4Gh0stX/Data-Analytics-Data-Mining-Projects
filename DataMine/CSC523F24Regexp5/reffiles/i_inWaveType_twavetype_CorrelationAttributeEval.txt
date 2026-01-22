@@ -1,0 +1,16 @@
+ModelKey:
+	CorrelationAttributeEval
+ModelType:
+	correlate
+TargetAttr:
+	twavetype
+TrainingFile:
+	./tempDataFiles/inWaveType.arff
+TestingFile:
+	None
+NumTrain:
+	5400
+NumTest:
+	0
+ModelResults:
+	None

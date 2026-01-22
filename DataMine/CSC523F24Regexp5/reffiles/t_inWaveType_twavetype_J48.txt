@@ -1,0 +1,47 @@
+ModelKey:
+	J48
+ModelType:
+	classify
+TargetAttr:
+	twavetype
+TrainingFile:
+	./tempDataFiles/inWaveType.arff
+TestingFile:
+	None
+NumTrain:
+	5400
+NumTest:
+	0
+ModelResults:
+	Classify(Target=twavetype, correct=5399, incorrect=1, kappa=0.9998, MAE=0.0001, RMSE=0.0079, RAE=0.0222, RRSE=2.1082, Instances=5400, NumberLeavesRules=9, TreeSize=17, TreeDepth=5, cmatrix=
+	=== Confusion Matrix ===
+	   a   b   c   d   e   f   <-- classified as
+	 900   0   0   0   0   0 |   a = triangle
+	   0 900   0   0   0   0 |   b = sine
+	   0   0 900   0   0   0 |   c = square
+	   0   0   0 900   0   0 |   d = pulse
+	   0   0   0   0 900   0 |   e = risingsaw
+	   0   0   0   0   1 899 |   f = fallingsaw
+	, ModelText=Options: -C 0.25 -M 2 
+	=== Classifier model (full training set) ===
+	J48 pruned tree
+	------------------
+	P100 <= -1339
+	|   P0 <= -8192
+	|   |   ampl10 <= 0.003449: sine (780.0)
+	|   |   ampl10 > 0.003449
+	|   |   |   freq5 <= 3.998437
+	|   |   |   |   freq6 <= 6.997009
+	|   |   |   |   |   ampl12 <= 0.01163: sine (120.0)
+	|   |   |   |   |   ampl12 > 0.01163: triangle (8.0)
+	|   |   |   |   freq6 > 6.997009: triangle (57.0)
+	|   |   |   freq5 > 3.998437: triangle (835.0)
+	|   P0 > -8192: fallingsaw (900.0)
+	P100 > -1339
+	|   rawfreq1 <= 1: pulse (900.0)
+	|   rawfreq1 > 1
+	|   |   freq4 <= 3.998504: risingsaw (900.0)
+	|   |   freq4 > 3.998504: square (900.0)
+	Number of Leaves  : 	9
+	Size of the tree : 	17
+	)

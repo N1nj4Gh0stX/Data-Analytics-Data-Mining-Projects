@@ -1,0 +1,1658 @@
+*******************************************************
+DATA 1 tryLag_0 CLASSIFIER gaussianNB TRAIN # 2077 TEST # 2077 kappa 0.110119 Correct 752 %correct 0.362061
+*******************************************************
+DATA 2 tryLag_1 CLASSIFIER gaussianNB TRAIN # 2077 TEST # 2077 kappa 0.235911 Correct 850 %correct 0.409244
+*******************************************************
+DATA 3 tryLag_2 CLASSIFIER gaussianNB TRAIN # 2077 TEST # 2077 kappa 0.323199 Correct 965 %correct 0.464612
+*******************************************************
+DATA 4 tryLag_3 CLASSIFIER gaussianNB TRAIN # 2077 TEST # 2077 kappa 0.442438 Correct 1171 %correct 0.563794
+*******************************************************
+DATA 5 tryLag_4 CLASSIFIER gaussianNB TRAIN # 2077 TEST # 2077 kappa 0.518067 Correct 1293 %correct 0.622532
+*******************************************************
+DATA 6 tryLag_5 CLASSIFIER gaussianNB TRAIN # 2077 TEST # 2077 kappa 0.574208 Correct 1381 %correct 0.664901
+*******************************************************
+DATA 7 tryLag_6 CLASSIFIER gaussianNB TRAIN # 2077 TEST # 2077 kappa 0.625694 Correct 1465 %correct 0.705344
+*******************************************************
+DATA 8 tryLag_7 CLASSIFIER gaussianNB TRAIN # 2077 TEST # 2077 kappa 0.669567 Correct 1535 %correct 0.739047
+*******************************************************
+DATA 9 tryLag_8 CLASSIFIER gaussianNB TRAIN # 2077 TEST # 2077 kappa 0.700169 Correct 1583 %correct 0.762157
+*******************************************************
+DATA 10 tryLag_9 CLASSIFIER gaussianNB TRAIN # 2077 TEST # 2077 kappa 0.718082 Correct 1610 %correct 0.775156
+*******************************************************
+DATA 11 tryLag_10 CLASSIFIER gaussianNB TRAIN # 2077 TEST # 2077 kappa 0.736210 Correct 1639 %correct 0.789119
+*******************************************************
+DATA 12 tryLag_11 CLASSIFIER gaussianNB TRAIN # 2077 TEST # 2077 kappa 0.754314 Correct 1669 %correct 0.803563
+*******************************************************
+DATA 13 tryLag_12 CLASSIFIER gaussianNB TRAIN # 2077 TEST # 2077 kappa 0.773823 Correct 1701 %correct 0.818970
+*******************************************************
+DATA 14 FullLag CLASSIFIER GaussianNB TRAIN # 4154 TEST # 4154 kappa 1.000000 Correct 4154 %correct 1.000000
+*******************************************************
+DATA 15 FullLag CLASSIFIER MultinomialNB TRAIN # 4154 TEST # 4154 kappa 0.815534 Correct 3528 %correct 0.849302
+*******************************************************
+DATA 16 FullLag CLASSIFIER CategoricalNB TRAIN # 4154 TEST # 4154 kappa 1.000000 Correct 4154 %correct 1.000000
+*******************************************************
+DATA 17 FullLag CLASSIFIER ComplementNB TRAIN # 4154 TEST # 4154 kappa 0.555900 Correct 2709 %correct 0.652143
+*******************************************************
+DATA 18 FullLag CLASSIFIER DecisionTreeClassifier TRAIN # 4154 TEST # 4154 kappa 1.000000 Correct 4154 %correct 1.000000
+43 LINES IN CLASSIFIER TREE, DEPTH = 6
+tmode = 
+|--- channel <= 1.50
+|   |--- dtonic <= 8.00
+|   |   |--- lagNote_8 <= 0.50
+|   |   |   |--- lagNote_6 <= 0.50
+|   |   |   |   |--- lagNote_10 <= 1.00
+|   |   |   |   |   |--- class: Ionian
+|   |   |   |   |--- lagNote_10 >  1.00
+|   |   |   |   |   |--- class: Locrian
+|   |   |   |--- lagNote_6 >  0.50
+|   |   |   |   |--- class: Locrian
+|   |   |--- lagNote_8 >  0.50
+|   |   |   |--- class: Locrian
+|   |--- dtonic >  8.00
+|   |   |--- class: Aeolian
+|--- channel >  1.50
+|   |--- lagNote_1 <= 0.50
+|   |   |--- channel <= 2.50
+|   |   |   |--- lagNote_3 <= 0.50
+|   |   |   |   |--- lagNote_6 <= 0.50
+|   |   |   |   |   |--- dtonic <= 8.00
+|   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |--- dtonic >  8.00
+|   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |--- lagNote_6 >  0.50
+|   |   |   |   |   |--- class: Chromatic
+|   |   |   |--- lagNote_3 >  0.50
+|   |   |   |   |--- movement <= 1.50
+|   |   |   |   |   |--- class: Dorian
+|   |   |   |   |--- movement >  1.50
+|   |   |   |   |   |--- class: Chromatic
+|   |   |--- channel >  2.50
+|   |   |   |--- lagNote_3 <= 0.50
+|   |   |   |   |--- dtonic <= 4.00
+|   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |--- dtonic >  4.00
+|   |   |   |   |   |--- class: Lydian
+|   |   |   |--- lagNote_3 >  0.50
+|   |   |   |   |--- class: Phrygian
+|   |--- lagNote_1 >  0.50
+|   |   |--- movement <= 1.50
+|   |   |   |--- class: Phrygian
+|   |   |--- movement >  1.50
+|   |   |   |--- class: Chromatic
+*******************************************************
+DATA 19 FullLag CLASSIFIER DecisionTreeClassifier_5 TRAIN # 4154 TEST # 4154 kappa 0.998208 Correct 4148 %correct 0.998556
+40 LINES IN CLASSIFIER TREE, DEPTH = 5
+tmode = 
+|--- channel <= 1.50
+|   |--- dtonic <= 8.00
+|   |   |--- lagNote_8 <= 0.50
+|   |   |   |--- lagNote_6 <= 0.50
+|   |   |   |   |--- lagNote_10 <= 1.00
+|   |   |   |   |   |--- class: Ionian
+|   |   |   |   |--- lagNote_10 >  1.00
+|   |   |   |   |   |--- class: Locrian
+|   |   |   |--- lagNote_6 >  0.50
+|   |   |   |   |--- class: Locrian
+|   |   |--- lagNote_8 >  0.50
+|   |   |   |--- class: Locrian
+|   |--- dtonic >  8.00
+|   |   |--- class: Aeolian
+|--- channel >  1.50
+|   |--- lagNote_1 <= 0.50
+|   |   |--- channel <= 2.50
+|   |   |   |--- lagNote_3 <= 0.50
+|   |   |   |   |--- lagNote_6 <= 0.50
+|   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |--- lagNote_6 >  0.50
+|   |   |   |   |   |--- class: Chromatic
+|   |   |   |--- lagNote_3 >  0.50
+|   |   |   |   |--- movement <= 1.50
+|   |   |   |   |   |--- class: Dorian
+|   |   |   |   |--- movement >  1.50
+|   |   |   |   |   |--- class: Chromatic
+|   |   |--- channel >  2.50
+|   |   |   |--- lagNote_3 <= 0.50
+|   |   |   |   |--- dtonic <= 4.00
+|   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |--- dtonic >  4.00
+|   |   |   |   |   |--- class: Lydian
+|   |   |   |--- lagNote_3 >  0.50
+|   |   |   |   |--- class: Phrygian
+|   |--- lagNote_1 >  0.50
+|   |   |--- dtonic <= 8.00
+|   |   |   |--- class: Chromatic
+|   |   |--- dtonic >  8.00
+|   |   |   |--- class: Phrygian
+*******************************************************
+DATA 20 FullLag CLASSIFIER BaggingClassfier TRAIN # 4154 TEST # 4154 kappa 1.000000 Correct 4154 %correct 1.000000
+*******************************************************
+DATA 21 FullLag CLASSIFIER KNeighborsClassifier_1 TRAIN # 4154 TEST # 4154 kappa 1.000000 Correct 4154 %correct 1.000000
+*******************************************************
+DATA 22 FullLag CLASSIFIER KNeighborsClassifier_2 TRAIN # 4154 TEST # 4154 kappa 0.801333 Correct 3501 %correct 0.842802
+*******************************************************
+DATA 23 FullLag CLASSIFIER KNeighborsClassifier_3 TRAIN # 4154 TEST # 4154 kappa 0.796141 Correct 3483 %correct 0.838469
+*******************************************************
+DATA 24 FullLag CLASSIFIER KNeighborsClassifier_4 TRAIN # 4154 TEST # 4154 kappa 0.727028 Correct 3266 %correct 0.786230
+*******************************************************
+DATA 25 FullLag CLASSIFIER KNeighborsClassifier_5 TRAIN # 4154 TEST # 4154 kappa 0.696630 Correct 3174 %correct 0.764083
+*******************************************************
+DATA 26 LagOnly CLASSIFIER GaussianNB TRAIN # 4154 TEST # 4154 kappa 0.786129 Correct 3445 %correct 0.829321
+*******************************************************
+DATA 27 LagOnly CLASSIFIER MultinomialNB TRAIN # 4154 TEST # 4154 kappa 0.799447 Correct 3500 %correct 0.842561
+*******************************************************
+DATA 28 LagOnly CLASSIFIER CategoricalNB TRAIN # 4154 TEST # 4154 kappa 0.824618 Correct 3576 %correct 0.860857
+*******************************************************
+DATA 29 LagOnly CLASSIFIER ComplementNB TRAIN # 4154 TEST # 4154 kappa 0.566487 Correct 2786 %correct 0.670679
+*******************************************************
+DATA 30 LagOnly CLASSIFIER DecisionTreeClassifier TRAIN # 4154 TEST # 4154 kappa 0.949056 Correct 3984 %correct 0.959076
+1369 LINES IN CLASSIFIER TREE, DEPTH = 22
+tmode = 
+|--- lagNote_3 <= 0.50
+|   |--- lagNote_6 <= 0.50
+|   |   |--- lagNote_10 <= 0.50
+|   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |--- lagNote_1 <= 0.50
+|   |   |   |   |   |--- lagNote_11 <= 4.50
+|   |   |   |   |   |   |--- lagNote_4 <= 4.50
+|   |   |   |   |   |   |   |--- lagNote_11 <= 1.50
+|   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_2 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 8.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  8.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 8.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 7.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  7.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  8.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |--- lagNote_2 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_2 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_2 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 8.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 7.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  7.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 2.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  2.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  8.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_8 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_8 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |--- lagNote_4 >  1.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |--- lagNote_11 >  1.50
+|   |   |   |   |   |   |   |   |--- lagNote_4 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 7.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  7.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |--- lagNote_9 >  2.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_2 <= 1.00
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_2 >  1.00
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |--- lagNote_4 >  0.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 7.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  7.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 >  3.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |--- lagNote_4 >  4.50
+|   |   |   |   |   |   |   |--- lagNote_7 <= 1.50
+|   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |--- lagNote_7 >  1.50
+|   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |--- lagNote_11 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_11 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |--- lagNote_11 >  4.50
+|   |   |   |   |   |   |--- lagNote_4 <= 1.50
+|   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |--- lagNote_4 >  1.50
+|   |   |   |   |   |   |   |--- lagNote_0 <= 1.00
+|   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |--- lagNote_0 >  1.00
+|   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |--- lagNote_1 >  0.50
+|   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |--- lagNote_2 <= 0.50
+|   |   |   |   |   |   |   |--- lagNote_0 <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |   |   |   |--- lagNote_0 >  0.50
+|   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |--- lagNote_2 >  0.50
+|   |   |   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |--- class: Chromatic
+|   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |--- lagNote_11 <= 0.50
+|   |   |   |   |   |--- lagNote_4 <= 0.50
+|   |   |   |   |   |   |--- lagNote_9 <= 1.50
+|   |   |   |   |   |   |   |--- lagNote_7 <= 1.50
+|   |   |   |   |   |   |   |   |--- lagNote_2 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |--- lagNote_5 >  1.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |--- lagNote_2 >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |   |   |   |--- lagNote_7 >  1.50
+|   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 8.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |--- lagNote_0 >  8.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |--- lagNote_9 >  1.50
+|   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |--- lagNote_4 >  0.50
+|   |   |   |   |   |   |--- lagNote_4 <= 3.50
+|   |   |   |   |   |   |   |--- lagNote_7 <= 6.50
+|   |   |   |   |   |   |   |   |--- lagNote_5 <= 1.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 2.00
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  2.00
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |--- lagNote_0 >  3.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 7.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  7.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |--- lagNote_5 >  1.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_4 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_4 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |--- lagNote_7 >  6.50
+|   |   |   |   |   |   |   |   |--- lagNote_4 <= 1.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |--- lagNote_0 >  3.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |--- lagNote_4 >  1.50
+|   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |--- lagNote_4 >  3.50
+|   |   |   |   |   |   |   |--- lagNote_5 <= 2.50
+|   |   |   |   |   |   |   |   |--- lagNote_2 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |--- lagNote_2 >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |--- lagNote_5 >  2.50
+|   |   |   |   |   |   |   |   |--- class: Ionian
+|   |   |   |   |--- lagNote_11 >  0.50
+|   |   |   |   |   |--- class: Ionian
+|   |   |--- lagNote_10 >  0.50
+|   |   |   |--- lagNote_4 <= 0.50
+|   |   |   |   |--- lagNote_11 <= 0.50
+|   |   |   |   |   |--- lagNote_1 <= 0.50
+|   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |--- lagNote_10 <= 2.50
+|   |   |   |   |   |   |   |   |--- lagNote_8 <= 2.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |--- lagNote_0 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 7.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  7.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_8 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_8 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |--- lagNote_8 >  2.50
+|   |   |   |   |   |   |   |   |   |--- class: Locrian
+|   |   |   |   |   |   |   |--- lagNote_10 >  2.50
+|   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 1.00
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  1.00
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 >  3.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |--- class: Mixolydian
+|   |   |   |   |   |--- lagNote_1 >  0.50
+|   |   |   |   |   |   |--- lagNote_5 <= 1.00
+|   |   |   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |   |   |--- lagNote_5 >  1.00
+|   |   |   |   |   |   |   |--- class: Locrian
+|   |   |   |   |--- lagNote_11 >  0.50
+|   |   |   |   |   |--- class: Chromatic
+|   |   |   |--- lagNote_4 >  0.50
+|   |   |   |   |--- class: Mixolydian
+|   |--- lagNote_6 >  0.50
+|   |   |--- lagNote_1 <= 0.50
+|   |   |   |--- lagNote_8 <= 0.50
+|   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |--- lagNote_10 <= 1.50
+|   |   |   |   |   |   |--- lagNote_0 <= 0.50
+|   |   |   |   |   |   |   |--- class: Locrian
+|   |   |   |   |   |   |--- lagNote_0 >  0.50
+|   |   |   |   |   |   |   |--- lagNote_9 <= 3.50
+|   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |--- lagNote_9 >  3.50
+|   |   |   |   |   |   |   |   |--- lagNote_11 <= 2.50
+|   |   |   |   |   |   |   |   |   |--- class: Lydian
+|   |   |   |   |   |   |   |   |--- lagNote_11 >  2.50
+|   |   |   |   |   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |   |--- lagNote_10 >  1.50
+|   |   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |--- lagNote_4 <= 0.50
+|   |   |   |   |   |   |--- class: Locrian
+|   |   |   |   |   |--- lagNote_4 >  0.50
+|   |   |   |   |   |   |--- class: Chromatic
+|   |   |   |--- lagNote_8 >  0.50
+|   |   |   |   |--- lagNote_7 <= 0.50
+|   |   |   |   |   |--- class: Locrian
+|   |   |   |   |--- lagNote_7 >  0.50
+|   |   |   |   |   |--- class: Chromatic
+|   |   |--- lagNote_1 >  0.50
+|   |   |   |--- lagNote_7 <= 0.50
+|   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |--- lagNote_8 <= 0.50
+|   |   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |   |--- lagNote_8 >  0.50
+|   |   |   |   |   |   |--- class: Locrian
+|   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |--- class: Chromatic
+|   |   |   |--- lagNote_7 >  0.50
+|   |   |   |   |--- class: Chromatic
+|--- lagNote_3 >  0.50
+|   |--- lagNote_4 <= 0.50
+|   |   |--- lagNote_7 <= 0.50
+|   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |--- lagNote_8 <= 0.50
+|   |   |   |   |   |--- lagNote_6 <= 1.00
+|   |   |   |   |   |   |--- lagNote_0 <= 2.50
+|   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |--- lagNote_0 >  2.50
+|   |   |   |   |   |   |   |--- lagNote_3 <= 2.50
+|   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |--- lagNote_3 >  2.50
+|   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.00
+|   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |--- lagNote_0 >  4.00
+|   |   |   |   |   |   |   |   |   |--- class: Locrian
+|   |   |   |   |   |--- lagNote_6 >  1.00
+|   |   |   |   |   |   |--- class: Locrian
+|   |   |   |   |--- lagNote_8 >  0.50
+|   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |--- lagNote_3 <= 4.50
+|   |   |   |   |   |   |   |--- class: Locrian
+|   |   |   |   |   |   |--- lagNote_3 >  4.50
+|   |   |   |   |   |   |   |--- lagNote_3 <= 5.50
+|   |   |   |   |   |   |   |   |--- lagNote_6 <= 1.00
+|   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |--- lagNote_6 >  1.00
+|   |   |   |   |   |   |   |   |   |--- class: Locrian
+|   |   |   |   |   |   |   |--- lagNote_3 >  5.50
+|   |   |   |   |   |   |   |   |--- class: Locrian
+|   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |--- lagNote_3 <= 2.50
+|   |   |   |   |   |   |   |--- class: Locrian
+|   |   |   |   |   |   |--- lagNote_3 >  2.50
+|   |   |   |   |   |   |   |--- lagNote_8 <= 1.50
+|   |   |   |   |   |   |   |   |--- lagNote_3 <= 4.50
+|   |   |   |   |   |   |   |   |   |--- class: Locrian
+|   |   |   |   |   |   |   |   |--- lagNote_3 >  4.50
+|   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |--- lagNote_8 >  1.50
+|   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- class: Locrian
+|   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |--- lagNote_1 <= 0.50
+|   |   |   |   |   |--- lagNote_0 <= 8.50
+|   |   |   |   |   |   |--- lagNote_10 <= 2.50
+|   |   |   |   |   |   |   |--- lagNote_3 <= 2.50
+|   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |--- lagNote_3 >  2.50
+|   |   |   |   |   |   |   |   |--- lagNote_0 <= 7.50
+|   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |--- lagNote_0 >  7.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |--- lagNote_10 >  2.50
+|   |   |   |   |   |   |   |--- lagNote_8 <= 1.00
+|   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |--- lagNote_8 >  1.00
+|   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |--- lagNote_0 >  8.50
+|   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |--- lagNote_1 >  0.50
+|   |   |   |   |   |--- class: Locrian
+|   |   |--- lagNote_7 >  0.50
+|   |   |   |--- lagNote_1 <= 0.50
+|   |   |   |   |--- lagNote_3 <= 3.50
+|   |   |   |   |   |--- lagNote_2 <= 0.50
+|   |   |   |   |   |   |--- lagNote_7 <= 1.50
+|   |   |   |   |   |   |   |--- lagNote_8 <= 0.50
+|   |   |   |   |   |   |   |   |--- lagNote_3 <= 2.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 8.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 7.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  7.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  8.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |--- lagNote_5 >  1.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |--- lagNote_3 >  2.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |--- lagNote_8 >  0.50
+|   |   |   |   |   |   |   |   |--- lagNote_8 <= 1.50
+|   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |--- lagNote_8 >  1.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_8 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 7.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  7.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |--- lagNote_8 >  2.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |--- lagNote_7 >  1.50
+|   |   |   |   |   |   |   |--- lagNote_5 <= 2.50
+|   |   |   |   |   |   |   |   |--- lagNote_8 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 7.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 3.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  3.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.00
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  7.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 9.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  9.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |--- lagNote_8 >  0.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_8 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_8 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  6.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  3.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_8 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_8 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |--- lagNote_5 >  1.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |--- lagNote_5 >  2.50
+|   |   |   |   |   |   |   |   |--- lagNote_10 <= 0.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |--- lagNote_10 >  0.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 >  4.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |--- lagNote_2 >  0.50
+|   |   |   |   |   |   |--- lagNote_5 <= 3.50
+|   |   |   |   |   |   |   |--- lagNote_0 <= 4.50
+|   |   |   |   |   |   |   |   |--- lagNote_0 <= 3.50
+|   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |--- lagNote_0 >  3.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_8 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_8 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 >  3.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |--- lagNote_0 >  4.50
+|   |   |   |   |   |   |   |   |--- lagNote_10 <= 1.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 3.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_5 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_2 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_10 >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |   |   |   |--- lagNote_7 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_5 >  2.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 >  3.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |--- lagNote_10 >  1.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  1.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |--- lagNote_5 >  3.50
+|   |   |   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |--- lagNote_3 >  3.50
+|   |   |   |   |   |--- lagNote_8 <= 0.50
+|   |   |   |   |   |   |--- lagNote_10 <= 0.50
+|   |   |   |   |   |   |   |--- lagNote_7 <= 4.00
+|   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |--- lagNote_7 >  4.00
+|   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |--- lagNote_10 >  0.50
+|   |   |   |   |   |   |   |--- lagNote_0 <= 3.50
+|   |   |   |   |   |   |   |   |--- lagNote_10 <= 1.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_3 <= 4.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |   |--- lagNote_3 >  4.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |--- lagNote_10 >  1.50
+|   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |--- lagNote_0 >  3.50
+|   |   |   |   |   |   |   |   |--- lagNote_7 <= 3.50
+|   |   |   |   |   |   |   |   |   |--- class: Dorian
+|   |   |   |   |   |   |   |   |--- lagNote_7 >  3.50
+|   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |--- lagNote_8 >  0.50
+|   |   |   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |   |   |--- lagNote_2 <= 0.50
+|   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |--- lagNote_2 >  0.50
+|   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |   |   |--- lagNote_0 <= 2.50
+|   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |--- lagNote_0 >  2.50
+|   |   |   |   |   |   |   |   |--- lagNote_7 <= 2.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 1.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |   |   |   |   |   |--- lagNote_10 >  1.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |--- lagNote_7 >  2.50
+|   |   |   |   |   |   |   |   |   |--- lagNote_10 <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |   |   |   |   |   |--- lagNote_10 >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: Aeolian
+|   |   |   |--- lagNote_1 >  0.50
+|   |   |   |   |--- lagNote_10 <= 0.50
+|   |   |   |   |   |--- lagNote_8 <= 0.50
+|   |   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |   |--- lagNote_8 >  0.50
+|   |   |   |   |   |   |--- class: Phrygian
+|   |   |   |   |--- lagNote_10 >  0.50
+|   |   |   |   |   |--- class: Phrygian
+|   |--- lagNote_4 >  0.50
+|   |   |--- class: Chromatic
+*******************************************************
+DATA 31 LagOnly CLASSIFIER DecisionTreeClassifier_5 TRAIN # 4154 TEST # 4154 kappa 0.772512 Correct 3413 %correct 0.821618
+67 LINES IN CLASSIFIER TREE, DEPTH = 5
+tmode = 
+|--- lagNote_3 <= 0.50
+|   |--- lagNote_6 <= 0.50
+|   |   |--- lagNote_10 <= 0.50
+|   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |--- lagNote_1 <= 0.50
+|   |   |   |   |   |--- class: Ionian
+|   |   |   |   |--- lagNote_1 >  0.50
+|   |   |   |   |   |--- class: Chromatic
+|   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |--- lagNote_11 <= 0.50
+|   |   |   |   |   |--- class: Ionian
+|   |   |   |   |--- lagNote_11 >  0.50
+|   |   |   |   |   |--- class: Ionian
+|   |   |--- lagNote_10 >  0.50
+|   |   |   |--- lagNote_4 <= 0.50
+|   |   |   |   |--- lagNote_11 <= 0.50
+|   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |--- lagNote_11 >  0.50
+|   |   |   |   |   |--- class: Chromatic
+|   |   |   |--- lagNote_4 >  0.50
+|   |   |   |   |--- class: Mixolydian
+|   |--- lagNote_6 >  0.50
+|   |   |--- lagNote_1 <= 0.50
+|   |   |   |--- lagNote_8 <= 0.50
+|   |   |   |   |--- lagNote_5 <= 0.50
+|   |   |   |   |   |--- class: Lydian
+|   |   |   |   |--- lagNote_5 >  0.50
+|   |   |   |   |   |--- class: Chromatic
+|   |   |   |--- lagNote_8 >  0.50
+|   |   |   |   |--- lagNote_7 <= 0.50
+|   |   |   |   |   |--- class: Locrian
+|   |   |   |   |--- lagNote_7 >  0.50
+|   |   |   |   |   |--- class: Chromatic
+|   |   |--- lagNote_1 >  0.50
+|   |   |   |--- lagNote_7 <= 0.50
+|   |   |   |   |--- lagNote_9 <= 0.50
+|   |   |   |   |   |--- class: Locrian
+|   |   |   |   |--- lagNote_9 >  0.50
+|   |   |   |   |   |--- class: Chromatic
+|   |   |   |--- lagNote_7 >  0.50
+|   |   |   |   |--- class: Chromatic
+|--- lagNote_3 >  0.50
+|   |--- lagNote_4 <= 0.50
+|   |   |--- lagNote_7 <= 0.50
+|   |   |   |--- lagNote_0 <= 5.50
+|   |   |   |   |--- lagNote_8 <= 0.50
+|   |   |   |   |   |--- class: Locrian
+|   |   |   |   |--- lagNote_8 >  0.50
+|   |   |   |   |   |--- class: Locrian
+|   |   |   |--- lagNote_0 >  5.50
+|   |   |   |   |--- lagNote_1 <= 0.50
+|   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |--- lagNote_1 >  0.50
+|   |   |   |   |   |--- class: Locrian
+|   |   |--- lagNote_7 >  0.50
+|   |   |   |--- lagNote_1 <= 0.50
+|   |   |   |   |--- lagNote_3 <= 3.50
+|   |   |   |   |   |--- class: Aeolian
+|   |   |   |   |--- lagNote_3 >  3.50
+|   |   |   |   |   |--- class: Dorian
+|   |   |   |--- lagNote_1 >  0.50
+|   |   |   |   |--- lagNote_10 <= 0.50
+|   |   |   |   |   |--- class: Chromatic
+|   |   |   |   |--- lagNote_10 >  0.50
+|   |   |   |   |   |--- class: Phrygian
+|   |--- lagNote_4 >  0.50
+|   |   |--- class: Chromatic
+*******************************************************
+DATA 32 LagOnly CLASSIFIER BaggingClassfier TRAIN # 4154 TEST # 4154 kappa 0.945564 Correct 3972 %correct 0.956187
+*******************************************************
+DATA 33 LagOnly CLASSIFIER KNeighborsClassifier_1 TRAIN # 4154 TEST # 4154 kappa 0.933538 Correct 3933 %correct 0.946798
+*******************************************************
+DATA 34 LagOnly CLASSIFIER KNeighborsClassifier_2 TRAIN # 4154 TEST # 4154 kappa 0.886866 Correct 3781 %correct 0.910207
+*******************************************************
+DATA 35 LagOnly CLASSIFIER KNeighborsClassifier_3 TRAIN # 4154 TEST # 4154 kappa 0.904158 Correct 3836 %correct 0.923447
+*******************************************************
+DATA 36 LagOnly CLASSIFIER KNeighborsClassifier_4 TRAIN # 4154 TEST # 4154 kappa 0.871395 Correct 3730 %correct 0.897930
+*******************************************************
+DATA 37 LagOnly CLASSIFIER KNeighborsClassifier_5 TRAIN # 4154 TEST # 4154 kappa 0.885959 Correct 3776 %correct 0.909003
+*******************************************************
+DATA 38 Mv_Ch_TONIC_MODE CLUSTERER kmeans_4 INSTANCES # 8308
+['CL', 'movement', 'channel', 'dtonic', 'tmode']
+[[0, 3, 3, 7, 'Lydian'],
+ [1, 1, 2, 9, 'Aeolian'],
+ [2, 3, 1, 7, 'Ionian'],
+ [3, 2, 3, 1, 'Chromatic']]
+*******************************************************
+DATA 39 Mv_Ch_TONIC_MODE CLUSTERER dbscan5_0.1 INSTANCES # 8308
+['CL', 'movement', 'channel', 'dtonic', 'tmode']
+[[0, 0, 0, 7, 'Ionian'],
+ [1, 0, 1, 7, 'Ionian'],
+ [2, 0, 2, 7, 'Mixolydian'],
+ [3, 0, 3, 7, 'Lydian'],
+ [4, 1, 0, 9, 'Aeolian'],
+ [5, 1, 1, 9, 'Aeolian'],
+ [6, 1, 2, 9, 'Dorian'],
+ [7, 1, 3, 9, 'Phrygian'],
+ [8, 2, 0, 7, 'Ionian'],
+ [9, 2, 1, 7, 'Locrian'],
+ [10, 2, 2, 7, 'Chromatic'],
+ [11, 2, 3, 1, 'Chromatic'],
+ [12, 3, 0, 7, 'Ionian'],
+ [13, 3, 1, 7, 'Ionian'],
+ [14, 3, 2, 7, 'Mixolydian'],
+ [15, 3, 3, 7, 'Lydian']]
+*******************************************************
+DATA 40 Mv_Ch_TONIC_MODE CLUSTERER kmeans_5 INSTANCES # 8308
+['CL', 'movement', 'channel', 'dtonic', 'tmode']
+[[0, 1, 2, 9, 'Aeolian'],
+ [1, 2, 3, 1, 'Chromatic'],
+ [2, 0, 3, 7, 'Lydian'],
+ [3, 3, 1, 7, 'Ionian'],
+ [4, 3, 3, 7, 'Lydian']]
+*******************************************************
+DATA 41 Mv_TONIC_MODE CLUSTERER kmeans_4 INSTANCES # 8308
+['CL', 'movement', 'dtonic', 'tmode']
+[[0, 3, 7, 'Ionian'],
+ [1, 2, 1, 'Chromatic'],
+ [2, 1, 9, 'Aeolian'],
+ [3, 0, 7, 'Ionian']]
+*******************************************************
+DATA 42 Mv_TONIC_MODE CLUSTERER dbscan5_0.1 INSTANCES # 8308
+['CL', 'movement', 'dtonic', 'tmode']
+[[0, 0, 7, 'Ionian'],
+ [1, 0, 7, 'Mixolydian'],
+ [2, 0, 7, 'Lydian'],
+ [3, 1, 9, 'Aeolian'],
+ [4, 1, 9, 'Dorian'],
+ [5, 1, 9, 'Phrygian'],
+ [6, 2, 7, 'Ionian'],
+ [7, 2, 7, 'Locrian'],
+ [8, 2, 7, 'Chromatic'],
+ [9, 2, 1, 'Chromatic'],
+ [10, 3, 7, 'Ionian'],
+ [11, 3, 7, 'Mixolydian'],
+ [12, 3, 7, 'Lydian']]

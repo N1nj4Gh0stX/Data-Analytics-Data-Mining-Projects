@@ -1,0 +1,16 @@
+ModelKey:
+	CfsSubsetEval
+ModelType:
+	correlate
+TargetAttr:
+	tduplication
+TrainingFile:
+	./tempDataFiles/CSC558Assn2Dupl.arff
+TestingFile:
+	None
+NumTrain:
+	5400
+NumTest:
+	0
+ModelResults:
+	None

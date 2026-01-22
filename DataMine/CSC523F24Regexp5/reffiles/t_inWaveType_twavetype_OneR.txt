@@ -1,0 +1,241 @@
+ModelKey:
+	OneR
+ModelType:
+	classify
+TargetAttr:
+	twavetype
+TrainingFile:
+	./tempDataFiles/inWaveType.arff
+TestingFile:
+	None
+NumTrain:
+	5400
+NumTest:
+	0
+ModelResults:
+	Classify(Target=twavetype, correct=4126, incorrect=1274, kappa=0.7169, MAE=0.0786, RMSE=0.2804, RAE=28.3111, RRSE=75.2477, Instances=5400, NumberLeavesRules=212, TreeSize=None, TreeDepth=None, cmatrix=
+	=== Confusion Matrix ===
+	   a   b   c   d   e   f   <-- classified as
+	 876  24   0   0   0   0 |   a = triangle
+	  48 852   0   0   0   0 |   b = sine
+	   0   0 745 123  13  19 |   c = square
+	   0   0 132 752   8   8 |   d = pulse
+	   0   0   9  21 464 406 |   e = risingsaw
+	   0   0  15  15 433 437 |   f = fallingsaw
+	, ModelText=Options: -B 6 
+	=== Classifier model (full training set) ===
+	ampl8:
+		< 1.325E-4	-> square
+		< 0.0059495	-> sine
+		< 0.0068520000000000005	-> triangle
+		< 0.0069960000000000005	-> sine
+		< 0.0070869999999999995	-> triangle
+		< 0.007235	-> sine
+		< 0.0074325	-> triangle
+		< 0.007645000000000001	-> sine
+		< 0.0077625	-> triangle
+		< 0.0084905	-> sine
+		< 0.008634	-> triangle
+		< 0.009934	-> sine
+		< 0.010541	-> triangle
+		< 0.012699499999999999	-> sine
+		< 0.0161805	-> triangle
+		< 0.0162505	-> sine
+		< 0.05364000000000001	-> triangle
+		< 0.068743	-> square
+		< 0.0690495	-> pulse
+		< 0.072741	-> square
+		< 0.073417	-> pulse
+		< 0.0746165	-> square
+		< 0.07473550000000001	-> pulse
+		< 0.0749595	-> square
+		< 0.075561	-> pulse
+		< 0.077777	-> square
+		< 0.0783085	-> pulse
+		< 0.0799365	-> square
+		< 0.080644	-> pulse
+		< 0.08084050000000001	-> square
+		< 0.08175450000000001	-> pulse
+		< 0.081999	-> square
+		< 0.0828915	-> pulse
+		< 0.0832215	-> square
+		< 0.083921	-> pulse
+		< 0.0843085	-> square
+		< 0.08480299999999999	-> pulse
+		< 0.085115	-> square
+		< 0.086937	-> pulse
+		< 0.087343	-> square
+		< 0.087837	-> pulse
+		< 0.087981	-> square
+		< 0.08844350000000001	-> pulse
+		< 0.08894099999999999	-> square
+		< 0.0893105	-> pulse
+		< 0.0894205	-> square
+		< 0.09012200000000001	-> pulse
+		< 0.09027299999999999	-> square
+		< 0.09329699999999999	-> pulse
+		< 0.0935165	-> square
+		< 0.09379100000000001	-> pulse
+		< 0.094	-> square
+		< 0.0944435	-> pulse
+		< 0.095358	-> square
+		< 0.0967095	-> pulse
+		< 0.097267	-> square
+		< 0.0979395	-> pulse
+		< 0.09873799999999999	-> square
+		< 0.1000675	-> pulse
+		< 0.102377	-> square
+		< 0.10431599999999999	-> pulse
+		< 0.10469149999999999	-> square
+		< 0.1050065	-> pulse
+		< 0.105402	-> square
+		< 0.1057675	-> pulse
+		< 0.1063855	-> square
+		< 0.1073335	-> pulse
+		< 0.1075395	-> square
+		< 0.1079565	-> pulse
+		< 0.1080795	-> square
+		< 0.108519	-> pulse
+		< 0.1088165	-> square
+		< 0.109281	-> pulse
+		< 0.110461	-> square
+		< 0.1107995	-> pulse
+		< 0.1110355	-> square
+		< 0.11277999999999999	-> pulse
+		< 0.113792	-> square
+		< 0.114347	-> pulse
+		< 0.11445	-> square
+		< 0.114738	-> pulse
+		< 0.11497	-> square
+		< 0.1175735	-> pulse
+		< 0.1180245	-> square
+		< 0.12026049999999999	-> pulse
+		< 0.1204905	-> square
+		< 0.12067	-> pulse
+		< 0.12166650000000001	-> square
+		< 0.124109	-> pulse
+		< 0.124192	-> square
+		< 0.1242625	-> pulse
+		< 0.1247875	-> square
+		< 0.12536550000000002	-> risingsaw
+		< 0.1255975	-> fallingsaw
+		< 0.125681	-> risingsaw
+		< 0.125747	-> pulse
+		< 0.12593300000000002	-> fallingsaw
+		< 0.126001	-> risingsaw
+		< 0.12618849999999998	-> fallingsaw
+		< 0.126403	-> risingsaw
+		< 0.12663649999999999	-> pulse
+		< 0.1268705	-> fallingsaw
+		< 0.127006	-> risingsaw
+		< 0.127056	-> pulse
+		< 0.12747550000000002	-> fallingsaw
+		< 0.1279105	-> risingsaw
+		< 0.128005	-> pulse
+		< 0.128337	-> fallingsaw
+		< 0.1288105	-> risingsaw
+		< 0.12908350000000002	-> fallingsaw
+		< 0.1293995	-> risingsaw
+		< 0.12957049999999998	-> fallingsaw
+		< 0.1298445	-> square
+		< 0.130807	-> fallingsaw
+		< 0.13267649999999998	-> risingsaw
+		< 0.13274550000000002	-> fallingsaw
+		< 0.1328095	-> risingsaw
+		< 0.133958	-> fallingsaw
+		< 0.13430599999999998	-> pulse
+		< 0.1350265	-> fallingsaw
+		< 0.13536900000000002	-> square
+		< 0.135605	-> risingsaw
+		< 0.1386305	-> fallingsaw
+		< 0.13945649999999998	-> risingsaw
+		< 0.1394765	-> fallingsaw
+		< 0.13959549999999998	-> risingsaw
+		< 0.1406655	-> fallingsaw
+		< 0.140682	-> risingsaw
+		< 0.1415305	-> square
+		< 0.1418795	-> risingsaw
+		< 0.14301750000000002	-> pulse
+		< 0.14319949999999998	-> fallingsaw
+		< 0.14321850000000003	-> risingsaw
+		< 0.1432365	-> fallingsaw
+		< 0.146481	-> risingsaw
+		< 0.1484545	-> fallingsaw
+		< 0.1484585	-> risingsaw
+		< 0.15072950000000002	-> fallingsaw
+		< 0.150737	-> risingsaw
+		< 0.1514885	-> fallingsaw
+		< 0.1518655	-> risingsaw
+		< 0.1523405	-> fallingsaw
+		< 0.15235149999999997	-> risingsaw
+		< 0.1523695	-> fallingsaw
+		< 0.153384	-> risingsaw
+		< 0.15647149999999999	-> fallingsaw
+		< 0.1564755	-> risingsaw
+		< 0.1564795	-> fallingsaw
+		< 0.1573045	-> risingsaw
+		< 0.160814	-> fallingsaw
+		< 0.163496	-> risingsaw
+		< 0.16788950000000002	-> fallingsaw
+		< 0.16789349999999997	-> risingsaw
+		< 0.17018450000000002	-> fallingsaw
+		< 0.1715755	-> risingsaw
+		< 0.174875	-> fallingsaw
+		< 0.17843350000000002	-> risingsaw
+		< 0.17933949999999999	-> fallingsaw
+		< 0.17943	-> risingsaw
+		< 0.1858475	-> fallingsaw
+		< 0.18935849999999999	-> risingsaw
+		< 0.189479	-> fallingsaw
+		< 0.19007049999999998	-> risingsaw
+		< 0.19322450000000002	-> fallingsaw
+		< 0.193558	-> risingsaw
+		< 0.1949815	-> fallingsaw
+		< 0.19617400000000002	-> risingsaw
+		< 0.1967395	-> fallingsaw
+		< 0.19724950000000002	-> risingsaw
+		< 0.19773000000000002	-> fallingsaw
+		< 0.19832	-> risingsaw
+		< 0.19870700000000002	-> fallingsaw
+		< 0.198962	-> risingsaw
+		< 0.1996595	-> fallingsaw
+		< 0.1996685	-> risingsaw
+		< 0.199743	-> fallingsaw
+		< 0.199797	-> risingsaw
+		< 0.20007049999999998	-> fallingsaw
+		< 0.20041350000000002	-> risingsaw
+		< 0.2005725	-> fallingsaw
+		< 0.200889	-> risingsaw
+		< 0.2014915	-> fallingsaw
+		< 0.201541	-> risingsaw
+		< 0.20175749999999998	-> fallingsaw
+		< 0.20177	-> risingsaw
+		< 0.202062	-> fallingsaw
+		< 0.2020705	-> risingsaw
+		< 0.20209850000000001	-> fallingsaw
+		< 0.2021935	-> risingsaw
+		< 0.20250649999999998	-> fallingsaw
+		< 0.2027655	-> risingsaw
+		< 0.20294600000000002	-> fallingsaw
+		< 0.203052	-> risingsaw
+		< 0.203234	-> fallingsaw
+		< 0.2036735	-> risingsaw
+		< 0.2036965	-> fallingsaw
+		< 0.203803	-> risingsaw
+		< 0.20523	-> fallingsaw
+		< 0.205284	-> risingsaw
+		< 0.20788649999999997	-> fallingsaw
+		< 0.2090745	-> risingsaw
+		< 0.209901	-> fallingsaw
+		< 0.22488550000000002	-> risingsaw
+		< 0.228225	-> fallingsaw
+		< 0.2378855	-> risingsaw
+		< 0.2401215	-> fallingsaw
+		< 0.2402635	-> risingsaw
+		< 0.2406855	-> fallingsaw
+		< 0.2561615	-> risingsaw
+		< 0.25619349999999996	-> fallingsaw
+		< 0.2595315	-> risingsaw
+		>= 0.2595315	-> fallingsaw
+	(4560/5400 instances correct)
+	)

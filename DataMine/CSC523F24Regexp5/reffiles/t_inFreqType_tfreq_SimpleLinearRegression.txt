@@ -1,0 +1,20 @@
+ModelKey:
+	SimpleLinearRegression
+ModelType:
+	regress
+TargetAttr:
+	tfreq
+TrainingFile:
+	./tempDataFiles/inFreqType.arff
+TestingFile:
+	None
+NumTrain:
+	5400
+NumTest:
+	0
+ModelResults:
+	Regress(Target=tfreq, pearsonr=0.5933, MAE=0.1952, RMSE=0.234, RAE=77.7192, RRSE=80.4765, Instances=5400, NumberLeavesRules=1, TreeSize=None, TreeDepth=None, ModelText==== Classifier model (full training set) ===
+	Linear regression on rawfreq1
+	0.75 * rawfreq1 + 0.3
+	Predicting 0 if attribute value is missing.
+	)
